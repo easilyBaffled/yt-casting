@@ -1,10 +1,61 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-11-30T07:41:05.131Z</id>
+    <id>urn:2026-12-01T15:33:52.960Z</id>
     <title>osmos::feed</title>
-    <updated>2026-11-30T07:41:05.131Z</updated>
+    <updated>2026-12-01T15:33:52.960Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes]]></title>
+        <id>https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/</id>
+        <link href="https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/"/>
+        <updated>2026-12-01T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Naima Nasrullah)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Build a Secure Password Generator with Python]]></title>
+        <id>6b0e018d2cb66b3df319a012</id>
+        <link href="https://www.freecodecamp.org/news/how-to-build-a-secure-password-generator-with-python/"/>
+        <updated>2026-11-30T23:06:53.000Z</updated>
+        <summary type="html"><![CDATA[A while ago I decided to build a password generator just to practice some Python. I fired up the editor, put together a script with the random module, and it worked great: if you give it a length, it]]></summary>
+        <author>
+            <name>Sameer Qaiser</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Build a Production-Ready Authentication & Authorization System with Angular and NestJS]]></title>
+        <id>6b0d8efba84f8b699f29755c</id>
+        <link href="https://www.freecodecamp.org/news/how-to-build-a-production-ready-authentication-authorization-system-with-angular-and-nestjs/"/>
+        <updated>2026-11-30T14:58:03.000Z</updated>
+        <summary type="html"><![CDATA[Authentication is one of those topics that seems like it would be simple. A user submits a username and password, the server verifies the credentials, and the application returns a token. But a secure]]></summary>
+        <author>
+            <name>Abanoub Kerols</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CSS timeline-scope: One Scroll, Multiple Carousels]]></title>
+        <id>https://css-tricks.com/?p=395601</id>
+        <link href="https://css-tricks.com/css-timeline-scope-multiple-carousels/"/>
+        <updated>2026-11-30T14:51:09.000Z</updated>
+        <summary type="html"><![CDATA[When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. One scroll, many elements.
+CSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Preethi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Little Magic In December’s Hustle (2026 Wallpapers Edition)]]></title>
+        <id>https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/</id>
+        <link href="https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/"/>
+        <updated>2026-11-30T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Cosima Mielke)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Using light-dark() without getting caught out]]></title>
         <id>https://css-tricks.com/?p=398761</id>
@@ -144,16 +195,6 @@ Dev Material Archive originally handwritten and published with love on CSS-Trick
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Write an API Migration Guide (With a Real Example)]]></title>
-        <id>6b009404336f5868385eb26f</id>
-        <link href="https://www.freecodecamp.org/news/how-to-write-an-api-migration-guide/"/>
-        <updated>2026-11-20T18:40:04.000Z</updated>
-        <summary type="html"><![CDATA[When an API releases a new version, every developer using it has to update their code. If they only get a changelog entry that says “pagination now uses cursors,” then they’ll have to figure things ou]]></summary>
-        <author>
-            <name>Chosen Vincent</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Andy Clarke answers six questions about Standout Designs for the Web]]></title>
         <id>https://css-tricks.com/?p=397535</id>
         <link href="https://css-tricks.com/andy-clarke-standout-designs-for-the-web-interview/"/>
@@ -163,16 +204,6 @@ The book draws …
 Andy Clarke answers six questions about Standout Designs for the Web originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Generate Synthetic Healthcare Data Using Synthea: A Hands On Tutorial]]></title>
-        <id>6aff718ab7bbd995ee693880</id>
-        <link href="https://www.freecodecamp.org/news/how-to-generate-synthetic-healthcare-data-using-synthea-a-hands-on-tutorial/"/>
-        <updated>2026-11-19T22:00:42.000Z</updated>
-        <summary type="html"><![CDATA[Healthcare generates huge amounts of data every day, from patient visits and lab results to diagnoses, medications, and medical imaging. For developers and data engineers building healthcare applicati]]></summary>
-        <author>
-            <name>Lakshmi Mahabaleshwara</name>
         </author>
     </entry>
     <entry>
@@ -301,17 +332,6 @@ RSS Club: CSS-Tricks Redesign Preview originally handwritten and published with 
         <summary type="html"><![CDATA[We’ve been working on something new! We’ve teamed up for a **new small community** for people doing UX-inside organizations — with weekly calls and a shared library of the business cases, templates, and research plans that have actually worked for other folks. [Jump to details](https://uxinsiders.boagworld.com/).]]></summary>
         <author>
             <name>hello@smashingmagazine.com (Paul Boag)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Taming Typography: Building a Modern CSS Reset]]></title>
-        <id>https://css-tricks.com/?p=396817</id>
-        <link href="https://css-tricks.com/taming-typography-modern-css-reset/"/>
-        <updated>2026-11-05T14:55:31.000Z</updated>
-        <summary type="html"><![CDATA[Stu created tidy-typography.css: a style reset for taming typography with modern CSS features for everything from fluid typography and vertical rhythm, to hyphens and variable fonts.
-Taming Typography: Building a Modern CSS Reset originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Stu Robson</name>
         </author>
     </entry>
     <entry>

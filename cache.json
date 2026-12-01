@@ -12,12 +12,22 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?p=395601",
+          "author": "Preethi",
+          "description": "When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. One scroll, many elements.\nCSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
+          "publishedOn": "2026-11-30T14:51:09.000Z",
+          "wordCount": 3084,
+          "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/12/carousel-slides.png"
+        },
+        {
           "id": "https://css-tricks.com/?p=398761",
           "author": "Geoff Graham",
           "description": "I honestly hadn't thought about \"getting caught\" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well.\nUsing light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
           "publishedOn": "2026-11-27T16:01:31.000Z",
-          "wordCount": 2448,
+          "wordCount": 2535,
           "title": "Using light-dark() without getting caught out",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/12/candles-lightbulb-1024x512.png"
         },
@@ -27,7 +37,7 @@
           "description": "Hey folks! I’m just so dang excited about this little project I’m working on with long-time author Lee Meyer that I had to share it with you before it goes out.\nWe’re going full 2013-meets-2026 with an art-directed piece that …\nRSS Club: Preview Art-Directed Scrollytelling Article originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/",
           "publishedOn": "2026-11-25T15:32:42.000Z",
-          "wordCount": 1721,
+          "wordCount": 1714,
           "title": "RSS Club: Preview Art-Directed Scrollytelling Article",
           "enclosure": {
             "url": "https://css-tricks.com/wp-content/uploads/2026/11/remix-scroll.mp4",
@@ -42,7 +52,7 @@
           "description": "Where style queries shine is when the condition and the styles need to live in different places, or when one condition needs to affect several things at once: components that keep working, and adapt sensibly, no matter where they end up.\nStyle Queries as Conditional Modifiers originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/css-style-queries-as-conditional-modifiers/",
           "publishedOn": "2026-11-25T14:06:34.000Z",
-          "wordCount": 3493,
+          "wordCount": 3483,
           "title": "Style Queries as Conditional Modifiers",
           "enclosure": {
             "url": "https://css-tricks.com/wp-content/uploads/2026/11/20261116-1529-04.2595129.mp4",
@@ -57,7 +67,7 @@
           "description": "It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users.\nUsing Fallbacks for a Robust Front-End originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/using-frontend-fallbacks/",
           "publishedOn": "2026-11-23T14:21:44.000Z",
-          "wordCount": 3314,
+          "wordCount": 3427,
           "title": "Using Fallbacks for a Robust Front-End",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2021/06/reset-refresh-recycle-default.jpg"
         },
@@ -67,7 +77,7 @@
           "description": "A new resource resurrecting lost web-dev articles and posts:\nThis is an archive of written articles about web development, web design, and web accessibility that once existed on the World Wide Web and which would otherwise be lost to \n…\nDev Material Archive originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/dev-material-archive/",
           "publishedOn": "2026-11-23T14:18:50.000Z",
-          "wordCount": 1873,
+          "wordCount": 1910,
           "title": "Dev Material Archive",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/06/technical-writing.jpg"
         },
@@ -77,7 +87,7 @@
           "description": "Web designer, author, and Stuff & Nonsense founder Andy Clarke has released Standout Designs for the Web, a new e-book that encourages designers to move beyond familiar templates and conventional layouts to create more personality-driven websites.\nThe book draws …\nAndy Clarke answers six questions about Standout Designs for the Web originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/andy-clarke-standout-designs-for-the-web-interview/",
           "publishedOn": "2026-11-20T15:03:47.000Z",
-          "wordCount": 2546,
+          "wordCount": 2539,
           "title": "Andy Clarke answers six questions about Standout Designs for the Web",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/standout-design-thumbmnail.png"
         },
@@ -87,7 +97,7 @@
           "description": "The CSS scroll-state() query, surprisingly, has nothing to do with whether you’re doom-scrolling in a state of existential dread. It does, however, allow you to change the CSS used based on scrolling behavior.\nscroll-state() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/almanac/functions/s/scroll-state/",
           "publishedOn": "2026-11-19T14:57:54.000Z",
-          "wordCount": 3933,
+          "wordCount": 3926,
           "title": "scroll-state()",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
         },
@@ -97,7 +107,7 @@
           "description": "It’s been a… year, huh? I think the most common emoji I’ve seen this year is “Face with Bags Under Eyes” (🫩) and that says a lot. One thing is for sure: the industry we make a living in is …\nWhen Everything Has Changed, What Do We Do Next? originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/when-everything-has-changed/",
           "publishedOn": "2026-11-18T14:55:21.000Z",
-          "wordCount": 4787,
+          "wordCount": 4959,
           "title": "When Everything Has Changed, What Do We Do Next?",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/06/brain-gears.png"
         },
@@ -107,7 +117,7 @@
           "description": "Imagine a CSS karaoke machine that displays a ball bouncing on text that incrementally highlights, based on progress through via speech recognition and running that kind of animation as a single predictable, holistic effect driven by one progress value.\nStaggering Scroll-Driven Animations with animation-range-start originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start/",
           "publishedOn": "2026-11-16T16:47:05.000Z",
-          "wordCount": 3732,
+          "wordCount": 3722,
           "title": "Staggering Scroll-Driven Animations with animation-range-start",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/06/staggered-items.png"
         },
@@ -117,7 +127,7 @@
           "description": "A big ol' roundup of Black Friday deals on front-end courses from the best independent publishers and educators in the business.\n10 Big Ol’ 2027 Black Friday Deals originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/2027-front-end-black-friday-deals/",
           "publishedOn": "2026-11-13T14:05:24.000Z",
-          "wordCount": 2983,
+          "wordCount": 2976,
           "title": "10 Big Ol’ 2027 Black Friday Deals",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/11/education-brackets.jpg"
         },
@@ -127,7 +137,7 @@
           "description": "Too many websites look alike. They use familiar layouts, repeat the same patterns, and often leave little impression once you’ve moved on. Andy Clarke explores how understanding a company’s story can lead to more distinctive designs, using modular and compound grids to create layouts with character.\nBeyond 12 Columns: Designing Layouts With Personality originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/beyond-12-columns/",
           "publishedOn": "2026-11-12T16:06:55.000Z",
-          "wordCount": 3717,
+          "wordCount": 3751,
           "title": "Beyond 12 Columns: Designing Layouts With Personality",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/css-tricks-1-8.webp"
         },
@@ -137,7 +147,7 @@
           "description": "Is the technique inspired by the DRY principle by identifying and reducing (if not eliminating) CSS declaration repetition still a relevant optimization strategy?\nCSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today? originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/css-using-declarations-just-once/",
           "publishedOn": "2026-11-10T16:42:18.000Z",
-          "wordCount": 3005,
+          "wordCount": 2998,
           "title": "CSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today?",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/04/ellipses-brackets.jpg"
         },
@@ -147,7 +157,7 @@
           "description": "Things look a little different around here? I hope so because we just pushed a site redesign! Here's everything new with the 20th(!!) version of CSS-Tricks.\nCSS-Tricks, Version 20 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/css-tricks-version-20/",
           "publishedOn": "2026-11-09T15:49:48.000Z",
-          "wordCount": 5153,
+          "wordCount": 5344,
           "title": "CSS-Tricks, Version 20",
           "enclosure": {
             "url": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-20-theme-tiggle.mp4",
@@ -162,19 +172,9 @@
           "description": "Hey you wonderful RSS subscribers! We just soft-pushed a site redesign and wanted to give ya'll the first heads-up. A full write-up is coming but here are the high-level details.\nRSS Club: CSS-Tricks Redesign Preview originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/css-tricks-redesign-preview/",
           "publishedOn": "2026-11-06T18:52:59.000Z",
-          "wordCount": 2474,
+          "wordCount": 2467,
           "title": "RSS Club: CSS-Tricks Redesign Preview",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/screenshot.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=396817",
-          "author": "Stu Robson",
-          "description": "Stu created tidy-typography.css: a style reset for taming typography with modern CSS features for everything from fluid typography and vertical rhythm, to hyphens and variable fonts.\nTaming Typography: Building a Modern CSS Reset originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/taming-typography-modern-css-reset/",
-          "publishedOn": "2026-11-05T14:55:31.000Z",
-          "wordCount": 5112,
-          "title": "Taming Typography: Building a Modern CSS Reset",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/02/text-wrap.png"
         }
       ]
     },
@@ -183,6 +183,36 @@
       "feedUrl": "https://www.smashingmagazine.com/feed/",
       "siteUrl": "https://www.smashingmagazine.com/",
       "articles": [
+        {
+          "id": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+          "author": "hello@smashingmagazine.com (Naima Nasrullah)",
+          "description": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
+          "link": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+          "publishedOn": "2026-12-01T10:00:00.000Z",
+          "wordCount": 6223,
+          "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg"
+        },
+        {
+          "id": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+          "author": "hello@smashingmagazine.com (Cosima Mielke)",
+          "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
+          "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+          "publishedOn": "2026-11-30T10:00:00.000Z",
+          "wordCount": 4692,
+          "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
+          "enclosure": {
+            "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png"
+        },
         {
           "id": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
           "author": "hello@smashingmagazine.com (Iris Lješnjanin)",
@@ -219,7 +249,7 @@
           "description": "An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.",
           "link": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
           "publishedOn": "2026-11-12T10:00:00.000Z",
-          "wordCount": 6063,
+          "wordCount": 6057,
           "title": "Should You Actually Add AI To That? A Four-Question Audit For Product Teams",
           "enclosure": {
             "url": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg",
@@ -249,7 +279,7 @@
           "description": "As LLM chat patterns become more widespread, making them accessible is essential to ensuring everyone can access the information, tools, and opportunities they offer. Drawing on his work improving these interfaces, Eric Bailey shares practical ways to make chat-based experiences on the web more accessible and usable for people who rely on assistive technology.",
           "link": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
           "publishedOn": "2026-11-05T13:00:00.000Z",
-          "wordCount": 6881,
+          "wordCount": 6883,
           "title": "Making Immersive LLM Chat Experiences More Accessible",
           "enclosure": {
             "url": "http://files.smashing.media/articles/making-immersive-llm-chat-experiences-more-accessible/making-immersive-llm-chat-experiences-more-accessible.jpg",
@@ -264,7 +294,7 @@
           "description": "Replacing JavaScript with a modern CSS feature can simplify a piece of code while making the wider application harder to reason about. Gabriel Shoyombo explores what happens when logic is split between CSS and JavaScript, sharing practical guidance to help you keep complexity in check during migration.",
           "link": "https://smashingmagazine.com/2026/11/modern-css-might-make-your-front-end-more-complex/",
           "publishedOn": "2026-11-03T10:00:00.000Z",
-          "wordCount": 7003,
+          "wordCount": 6994,
           "title": "Modern CSS Might Make Your Front-End More Complex",
           "enclosure": {
             "url": "http://files.smashing.media/articles/modern-css-might-make-your-front-end-more-complex/modern-css-might-make-your-front-end-more-complex.jpg",
@@ -280,6 +310,26 @@
       "feedUrl": "https://www.freecodecamp.org/news/rss/",
       "siteUrl": "https://www.freecodecamp.org/news/",
       "articles": [
+        {
+          "id": "6b0e018d2cb66b3df319a012",
+          "author": "Sameer Qaiser",
+          "description": "A while ago I decided to build a password generator just to practice some Python. I fired up the editor, put together a script with the random module, and it worked great: if you give it a length, it",
+          "link": "https://www.freecodecamp.org/news/how-to-build-a-secure-password-generator-with-python/",
+          "publishedOn": "2026-11-30T23:06:53.000Z",
+          "wordCount": 2187,
+          "title": "How to Build a Secure Password Generator with Python",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/7a9cfcd2-adac-49c4-a097-ec862953ab5b.png"
+        },
+        {
+          "id": "6b0d8efba84f8b699f29755c",
+          "author": "Abanoub Kerols",
+          "description": "Authentication is one of those topics that seems like it would be simple. A user submits a username and password, the server verifies the credentials, and the application returns a token. But a secure",
+          "link": "https://www.freecodecamp.org/news/how-to-build-a-production-ready-authentication-authorization-system-with-angular-and-nestjs/",
+          "publishedOn": "2026-11-30T14:58:03.000Z",
+          "wordCount": 16358,
+          "title": "How to Build a Production-Ready Authentication & Authorization System with Angular and NestJS",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/adb9ee17-68b0-475e-ab46-6e023aa1cf7d.png"
+        },
         {
           "id": "6b0740e9d9c19e6e465e6cbf",
           "author": "Shradha Puri",
@@ -306,7 +356,7 @@
           "description": "If you've created a Next.js project with shadcn/ui recently, there's a good chance dark mode is already set up. I noticed this while looking through a fresh project. I opened app/globals.css expecting",
           "link": "https://www.freecodecamp.org/news/how-to-set-up-and-customize-light-and-dark-mode-in-shadcn-with-next-js/",
           "publishedOn": "2026-11-25T00:14:03.000Z",
-          "wordCount": 6569,
+          "wordCount": 6574,
           "title": "How to Set Up and Customize Light and Dark Mode in shadcn with Next.js",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e0f2c2e490269cb30227a2b/cec83f18-c647-46a4-a7ca-125aea525bed.png"
         },
@@ -316,7 +366,7 @@
           "description": "Phishing attacks are getting harder to recognize. And no, it isn't just because hackers have become better at hiding spelling mistakes. Some phishing emails now look almost identical to genuine securi",
           "link": "https://www.freecodecamp.org/news/how-phishing-attacks-work/",
           "publishedOn": "2026-11-24T22:32:36.000Z",
-          "wordCount": 4948,
+          "wordCount": 4949,
           "title": "How Phishing Attacks Actually Work (And How Developers Can Spot Them)",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/cb02608a-4ac9-48f2-8d81-5c5684ab9892.png"
         },
@@ -326,7 +376,7 @@
           "description": "The Microsoft Azure AI Fundamentals (AI-901) is an entry-level certification that covers AI concepts, Microsoft Foundry, and a set of Azure AI services. It replaces the AI-900, and its exam guide is o",
           "link": "https://www.freecodecamp.org/news/pass-the-microsoft-azure-ai-fundamentals-ai-901-certification-exam/",
           "publishedOn": "2026-11-24T15:54:49.000Z",
-          "wordCount": 1588,
+          "wordCount": 1582,
           "title": "Pass the Microsoft Azure AI Fundamentals (AI-901) Certification Exam",
           "imageUrl": "https://i.ytimg.com/vi/rCx4SCd4N-s/maxresdefault.jpg"
         },
@@ -336,7 +386,7 @@
           "description": "GitHub CLI is a command-line tool that lets you manage GitHub's web features right in your local terminal. You can manage repositories, issues, pull requests, and automation workflows without needing",
           "link": "https://www.freecodecamp.org/news/how-to-use-the-github-cli-with-github-actions/",
           "publishedOn": "2026-11-23T15:17:35.000Z",
-          "wordCount": 3269,
+          "wordCount": 3271,
           "title": "How to Use the GitHub CLI with GitHub Actions",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/4765e26b-1a6a-4ad7-9030-ac357eea5432.png"
         },
@@ -359,26 +409,6 @@
           "wordCount": 2407,
           "title": "AI Network Firewalls for Enterprise Security Architecture",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/a1dcbb09-9eb5-4c61-99c3-3da86dd82dea.png"
-        },
-        {
-          "id": "6b009404336f5868385eb26f",
-          "author": "Chosen Vincent",
-          "description": "When an API releases a new version, every developer using it has to update their code. If they only get a changelog entry that says “pagination now uses cursors,” then they’ll have to figure things ou",
-          "link": "https://www.freecodecamp.org/news/how-to-write-an-api-migration-guide/",
-          "publishedOn": "2026-11-20T18:40:04.000Z",
-          "wordCount": 5844,
-          "title": "How to Write an API Migration Guide (With a Real Example)",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/47f2ef1a-31ff-4032-9f99-f98e293f7d92.png"
-        },
-        {
-          "id": "6aff718ab7bbd995ee693880",
-          "author": "Lakshmi Mahabaleshwara",
-          "description": "Healthcare generates huge amounts of data every day, from patient visits and lab results to diagnoses, medications, and medical imaging. For developers and data engineers building healthcare applicati",
-          "link": "https://www.freecodecamp.org/news/how-to-generate-synthetic-healthcare-data-using-synthea-a-hands-on-tutorial/",
-          "publishedOn": "2026-11-19T22:00:42.000Z",
-          "wordCount": 4898,
-          "title": "How to Generate Synthetic Healthcare Data Using Synthea: A Hands On Tutorial",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/17f495db-a70b-427b-a69d-4b200d573081.png"
         }
       ]
     }
