@@ -1,10 +1,79 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-01T15:33:52.960Z</id>
+    <id>urn:2026-12-02T21:09:35.670Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-01T15:33:52.960Z</updated>
+    <updated>2026-12-02T21:09:35.670Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[How to Use SQLAlchemy ORM to Work with Databases in Python]]></title>
+        <id>6b1049f4ae28eaa526daa1aa</id>
+        <link href="https://www.freecodecamp.org/news/how-to-use-sqlalchemy-orm-to-work-with-databases-in-python/"/>
+        <updated>2026-12-02T16:40:20.000Z</updated>
+        <summary type="html"><![CDATA[Python applications often store their data in relational databases. When you write the SQL yourself, you also have to turn rows into objects, link related records, and protect queries against SQL inje]]></summary>
+        <author>
+            <name>Bala Priya C</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Expanded Font Fallbacks]]></title>
+        <id>https://css-tricks.com/?p=396152</id>
+        <link href="https://css-tricks.com/expanded-font-fallbacks/"/>
+        <updated>2026-12-02T15:03:43.000Z</updated>
+        <summary type="html"><![CDATA[I’m replacing the heading font in a project with a new variable file. Easy enough to register the new font with @font-face right?
+@font-face {
+  font-family: "NewFont";
+  src: url("./fonts/NewFont-Variable.woff2") format("woff2") tech(variations);
+  font-display: swap;
+  font-weight: 200 700;
+}
+It’s declared on …
+Expanded Font Fallbacks originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Geoff Graham</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[alpha()]]></title>
+        <id>https://css-tricks.com/?page_id=398844</id>
+        <link href="https://css-tricks.com/almanac/functions/a/alpha/"/>
+        <updated>2026-12-01T17:39:54.000Z</updated>
+        <summary type="html"><![CDATA[The CSS alpha() function takes a relative color and adds transparency to it.
+alpha() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Geoff Graham</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How Social Engineering Attacks work and How to Defend Against Them]]></title>
+        <id>6b0efd53f95e25e6b6366733</id>
+        <link href="https://www.freecodecamp.org/news/social-engineering-attacks-developers/"/>
+        <updated>2026-12-01T17:01:07.000Z</updated>
+        <summary type="html"><![CDATA[Developers spend a lot of time making sure their code is secure. They check dependencies, fix vulnerabilities, review pull requests, and try to catch anything that could put their applications at risk]]></summary>
+        <author>
+            <name>Reetain Raina</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Standardize Healthcare Data Using OMOP CDM and PySpark]]></title>
+        <id>6b0ef9214de318dc98dd0ba7</id>
+        <link href="https://www.freecodecamp.org/news/how-to-standardize-healthcare-data-using-omop-cdm-and-pyspark/"/>
+        <updated>2026-12-01T16:43:13.000Z</updated>
+        <summary type="html"><![CDATA[Healthcare data comes from various systems like electronic health records (EHRs), laboratory systems, pharmacies, medical imaging systems, and billing applications. And each system may use different d]]></summary>
+        <author>
+            <name>Lakshmi Mahabaleshwara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Learn Cybersecurity for Back End Developers]]></title>
+        <id>6b0eec38d8ddb3a3496c77d9</id>
+        <link href="https://www.freecodecamp.org/news/learn-cybersecurity-for-back-end-developers/"/>
+        <updated>2026-12-01T15:48:08.000Z</updated>
+        <summary type="html"><![CDATA[STRIDE is a checklist for spotting what could go wrong in an application at design time, and the OWASP Top 10 is a shared list of the web vulnerabilities that developers most often release into live a]]></summary>
+        <author>
+            <name>Beau Carnes</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes]]></title>
         <id>https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/</id>
@@ -128,46 +197,6 @@ Style Queries as Conditional Modifiers originally handwritten and published with
         <summary type="html"><![CDATA[Phishing attacks are getting harder to recognize. And no, it isn't just because hackers have become better at hiding spelling mistakes. Some phishing emails now look almost identical to genuine securi]]></summary>
         <author>
             <name>Reetain Raina</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Pass the Microsoft Azure AI Fundamentals (AI-901) Certification Exam]]></title>
-        <id>6b05b3498a6cb0ff981c0f3f</id>
-        <link href="https://www.freecodecamp.org/news/pass-the-microsoft-azure-ai-fundamentals-ai-901-certification-exam/"/>
-        <updated>2026-11-24T15:54:49.000Z</updated>
-        <summary type="html"><![CDATA[The Microsoft Azure AI Fundamentals (AI-901) is an entry-level certification that covers AI concepts, Microsoft Foundry, and a set of Azure AI services. It replaces the AI-900, and its exam guide is o]]></summary>
-        <author>
-            <name>Beau Carnes</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Use the GitHub CLI with GitHub Actions]]></title>
-        <id>6b04590fe116d564954b31ad</id>
-        <link href="https://www.freecodecamp.org/news/how-to-use-the-github-cli-with-github-actions/"/>
-        <updated>2026-11-23T15:17:35.000Z</updated>
-        <summary type="html"><![CDATA[GitHub CLI is a command-line tool that lets you manage GitHub's web features right in your local terminal. You can manage repositories, issues, pull requests, and automation workflows without needing]]></summary>
-        <author>
-            <name>Rajdeep Singh</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Standardize MLOps Reporting and Evaluation using an Open Source Python Package]]></title>
-        <id>6b04581bc6f7393e301ba3cd</id>
-        <link href="https://www.freecodecamp.org/news/how-to-standardize-mlops-reporting-and-evaluation-using-an-open-source-python-package/"/>
-        <updated>2026-11-23T15:13:31.000Z</updated>
-        <summary type="html"><![CDATA[Working on machine learning projects in production can be a bit challenging. If you've built models in real-world environments, you know how quickly things get complicated once you step outside the cl]]></summary>
-        <author>
-            <name>Chidiebere Njoku</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Network Firewalls for Enterprise Security Architecture]]></title>
-        <id>6b0457f1f1e50f6d0a06ec3f</id>
-        <link href="https://www.freecodecamp.org/news/ai-network-firewalls-for-enterprise-security-architecture/"/>
-        <updated>2026-11-23T15:12:49.000Z</updated>
-        <summary type="html"><![CDATA[Enterprise AI traffic is hard to secure because security-relevant information is often inside an otherwise legitimate connection. A developer can send source code to a coding assistant over HTTPS. An]]></summary>
-        <author>
-            <name>Manish Shivanandhan</name>
         </author>
     </entry>
     <entry>
@@ -300,28 +329,6 @@ Beyond 12 Columns: Designing Layouts With Personality originally handwritten and
 CSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today? originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Jens Oliver Meiert</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[CSS-Tricks, Version 20]]></title>
-        <id>https://css-tricks.com/?p=397812</id>
-        <link href="https://css-tricks.com/css-tricks-version-20/"/>
-        <updated>2026-11-09T15:49:48.000Z</updated>
-        <summary type="html"><![CDATA[Things look a little different around here? I hope so because we just pushed a site redesign! Here's everything new with the 20th(!!) version of CSS-Tricks.
-CSS-Tricks, Version 20 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[RSS Club: CSS-Tricks Redesign Preview]]></title>
-        <id>https://css-tricks.com/?p=397890</id>
-        <link href="https://css-tricks.com/css-tricks-redesign-preview/"/>
-        <updated>2026-11-06T18:52:59.000Z</updated>
-        <summary type="html"><![CDATA[Hey you wonderful RSS subscribers! We just soft-pushed a site redesign and wanted to give ya'll the first heads-up. A full write-up is coming but here are the high-level details.
-RSS Club: CSS-Tricks Redesign Preview originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
         </author>
     </entry>
     <entry>

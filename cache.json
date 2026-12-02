@@ -12,12 +12,32 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?p=396152",
+          "author": "Geoff Graham",
+          "description": "I’m replacing the heading font in a project with a new variable file. Easy enough to register the new font with @font-face right?\n@font-face {\n  font-family: \"NewFont\";\n  src: url(\"./fonts/NewFont-Variable.woff2\") format(\"woff2\") tech(variations);\n  font-display: swap;\n  font-weight: 200 700;\n}\nIt’s declared on …\nExpanded Font Fallbacks originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/expanded-font-fallbacks/",
+          "publishedOn": "2026-12-02T15:03:43.000Z",
+          "wordCount": 2186,
+          "title": "Expanded Font Fallbacks",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/02/system-fonts.jpg"
+        },
+        {
+          "id": "https://css-tricks.com/?page_id=398844",
+          "author": "Geoff Graham",
+          "description": "The CSS alpha() function takes a relative color and adds transparency to it.\nalpha() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/almanac/functions/a/alpha/",
+          "publishedOn": "2026-12-01T17:39:54.000Z",
+          "wordCount": 2948,
+          "title": "alpha()",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
+        },
+        {
           "id": "https://css-tricks.com/?p=395601",
           "author": "Preethi",
           "description": "When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. One scroll, many elements.\nCSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
           "publishedOn": "2026-11-30T14:51:09.000Z",
-          "wordCount": 3084,
+          "wordCount": 3133,
           "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/12/carousel-slides.png"
         },
@@ -150,31 +170,6 @@
           "wordCount": 2998,
           "title": "CSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today?",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/04/ellipses-brackets.jpg"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397812",
-          "author": "Geoff Graham",
-          "description": "Things look a little different around here? I hope so because we just pushed a site redesign! Here's everything new with the 20th(!!) version of CSS-Tricks.\nCSS-Tricks, Version 20 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/css-tricks-version-20/",
-          "publishedOn": "2026-11-09T15:49:48.000Z",
-          "wordCount": 5344,
-          "title": "CSS-Tricks, Version 20",
-          "enclosure": {
-            "url": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-20-theme-tiggle.mp4",
-            "length": "7389584",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/screenshot.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397890",
-          "author": "Geoff Graham",
-          "description": "Hey you wonderful RSS subscribers! We just soft-pushed a site redesign and wanted to give ya'll the first heads-up. A full write-up is coming but here are the high-level details.\nRSS Club: CSS-Tricks Redesign Preview originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/css-tricks-redesign-preview/",
-          "publishedOn": "2026-11-06T18:52:59.000Z",
-          "wordCount": 2467,
-          "title": "RSS Club: CSS-Tricks Redesign Preview",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/screenshot.png"
         }
       ]
     },
@@ -204,7 +199,7 @@
           "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
           "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
           "publishedOn": "2026-11-30T10:00:00.000Z",
-          "wordCount": 4692,
+          "wordCount": 4690,
           "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
           "enclosure": {
             "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
@@ -249,7 +244,7 @@
           "description": "An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.",
           "link": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
           "publishedOn": "2026-11-12T10:00:00.000Z",
-          "wordCount": 6057,
+          "wordCount": 6060,
           "title": "Should You Actually Add AI To That? A Four-Question Audit For Product Teams",
           "enclosure": {
             "url": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg",
@@ -279,7 +274,7 @@
           "description": "As LLM chat patterns become more widespread, making them accessible is essential to ensuring everyone can access the information, tools, and opportunities they offer. Drawing on his work improving these interfaces, Eric Bailey shares practical ways to make chat-based experiences on the web more accessible and usable for people who rely on assistive technology.",
           "link": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
           "publishedOn": "2026-11-05T13:00:00.000Z",
-          "wordCount": 6883,
+          "wordCount": 6984,
           "title": "Making Immersive LLM Chat Experiences More Accessible",
           "enclosure": {
             "url": "http://files.smashing.media/articles/making-immersive-llm-chat-experiences-more-accessible/making-immersive-llm-chat-experiences-more-accessible.jpg",
@@ -294,7 +289,7 @@
           "description": "Replacing JavaScript with a modern CSS feature can simplify a piece of code while making the wider application harder to reason about. Gabriel Shoyombo explores what happens when logic is split between CSS and JavaScript, sharing practical guidance to help you keep complexity in check during migration.",
           "link": "https://smashingmagazine.com/2026/11/modern-css-might-make-your-front-end-more-complex/",
           "publishedOn": "2026-11-03T10:00:00.000Z",
-          "wordCount": 6994,
+          "wordCount": 6990,
           "title": "Modern CSS Might Make Your Front-End More Complex",
           "enclosure": {
             "url": "http://files.smashing.media/articles/modern-css-might-make-your-front-end-more-complex/modern-css-might-make-your-front-end-more-complex.jpg",
@@ -311,6 +306,46 @@
       "siteUrl": "https://www.freecodecamp.org/news/",
       "articles": [
         {
+          "id": "6b1049f4ae28eaa526daa1aa",
+          "author": "Bala Priya C",
+          "description": "Python applications often store their data in relational databases. When you write the SQL yourself, you also have to turn rows into objects, link related records, and protect queries against SQL inje",
+          "link": "https://www.freecodecamp.org/news/how-to-use-sqlalchemy-orm-to-work-with-databases-in-python/",
+          "publishedOn": "2026-12-02T16:40:20.000Z",
+          "wordCount": 3198,
+          "title": "How to Use SQLAlchemy ORM to Work with Databases in Python",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/280fa6d1-8f81-4073-9ce0-4748bc308a83.png"
+        },
+        {
+          "id": "6b0efd53f95e25e6b6366733",
+          "author": "Reetain Raina",
+          "description": "Developers spend a lot of time making sure their code is secure. They check dependencies, fix vulnerabilities, review pull requests, and try to catch anything that could put their applications at risk",
+          "link": "https://www.freecodecamp.org/news/social-engineering-attacks-developers/",
+          "publishedOn": "2026-12-01T17:01:07.000Z",
+          "wordCount": 5403,
+          "title": "How Social Engineering Attacks work and How to Defend Against Them",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/7f7ae38b-b209-4d2f-8e21-dedd40aaaba4.png"
+        },
+        {
+          "id": "6b0ef9214de318dc98dd0ba7",
+          "author": "Lakshmi Mahabaleshwara",
+          "description": "Healthcare data comes from various systems like electronic health records (EHRs), laboratory systems, pharmacies, medical imaging systems, and billing applications. And each system may use different d",
+          "link": "https://www.freecodecamp.org/news/how-to-standardize-healthcare-data-using-omop-cdm-and-pyspark/",
+          "publishedOn": "2026-12-01T16:43:13.000Z",
+          "wordCount": 4606,
+          "title": "How to Standardize Healthcare Data Using OMOP CDM and PySpark",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/91984fb5-8e94-42ee-99ec-d90ab9bd974c.png"
+        },
+        {
+          "id": "6b0eec38d8ddb3a3496c77d9",
+          "author": "Beau Carnes",
+          "description": "STRIDE is a checklist for spotting what could go wrong in an application at design time, and the OWASP Top 10 is a shared list of the web vulnerabilities that developers most often release into live a",
+          "link": "https://www.freecodecamp.org/news/learn-cybersecurity-for-back-end-developers/",
+          "publishedOn": "2026-12-01T15:48:08.000Z",
+          "wordCount": 1616,
+          "title": "Learn Cybersecurity for Back End Developers",
+          "imageUrl": "https://i.ytimg.com/vi/aFfeYlz90vw/maxresdefault.jpg"
+        },
+        {
           "id": "6b0e018d2cb66b3df319a012",
           "author": "Sameer Qaiser",
           "description": "A while ago I decided to build a password generator just to practice some Python. I fired up the editor, put together a script with the random module, and it worked great: if you give it a length, it",
@@ -326,7 +361,7 @@
           "description": "Authentication is one of those topics that seems like it would be simple. A user submits a username and password, the server verifies the credentials, and the application returns a token. But a secure",
           "link": "https://www.freecodecamp.org/news/how-to-build-a-production-ready-authentication-authorization-system-with-angular-and-nestjs/",
           "publishedOn": "2026-11-30T14:58:03.000Z",
-          "wordCount": 16358,
+          "wordCount": 16400,
           "title": "How to Build a Production-Ready Authentication & Authorization System with Angular and NestJS",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/adb9ee17-68b0-475e-ab46-6e023aa1cf7d.png"
         },
@@ -356,7 +391,7 @@
           "description": "If you've created a Next.js project with shadcn/ui recently, there's a good chance dark mode is already set up. I noticed this while looking through a fresh project. I opened app/globals.css expecting",
           "link": "https://www.freecodecamp.org/news/how-to-set-up-and-customize-light-and-dark-mode-in-shadcn-with-next-js/",
           "publishedOn": "2026-11-25T00:14:03.000Z",
-          "wordCount": 6574,
+          "wordCount": 6569,
           "title": "How to Set Up and Customize Light and Dark Mode in shadcn with Next.js",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e0f2c2e490269cb30227a2b/cec83f18-c647-46a4-a7ca-125aea525bed.png"
         },
@@ -366,49 +401,9 @@
           "description": "Phishing attacks are getting harder to recognize. And no, it isn't just because hackers have become better at hiding spelling mistakes. Some phishing emails now look almost identical to genuine securi",
           "link": "https://www.freecodecamp.org/news/how-phishing-attacks-work/",
           "publishedOn": "2026-11-24T22:32:36.000Z",
-          "wordCount": 4949,
+          "wordCount": 4948,
           "title": "How Phishing Attacks Actually Work (And How Developers Can Spot Them)",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/cb02608a-4ac9-48f2-8d81-5c5684ab9892.png"
-        },
-        {
-          "id": "6b05b3498a6cb0ff981c0f3f",
-          "author": "Beau Carnes",
-          "description": "The Microsoft Azure AI Fundamentals (AI-901) is an entry-level certification that covers AI concepts, Microsoft Foundry, and a set of Azure AI services. It replaces the AI-900, and its exam guide is o",
-          "link": "https://www.freecodecamp.org/news/pass-the-microsoft-azure-ai-fundamentals-ai-901-certification-exam/",
-          "publishedOn": "2026-11-24T15:54:49.000Z",
-          "wordCount": 1582,
-          "title": "Pass the Microsoft Azure AI Fundamentals (AI-901) Certification Exam",
-          "imageUrl": "https://i.ytimg.com/vi/rCx4SCd4N-s/maxresdefault.jpg"
-        },
-        {
-          "id": "6b04590fe116d564954b31ad",
-          "author": "Rajdeep Singh",
-          "description": "GitHub CLI is a command-line tool that lets you manage GitHub's web features right in your local terminal. You can manage repositories, issues, pull requests, and automation workflows without needing",
-          "link": "https://www.freecodecamp.org/news/how-to-use-the-github-cli-with-github-actions/",
-          "publishedOn": "2026-11-23T15:17:35.000Z",
-          "wordCount": 3271,
-          "title": "How to Use the GitHub CLI with GitHub Actions",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/4765e26b-1a6a-4ad7-9030-ac357eea5432.png"
-        },
-        {
-          "id": "6b04581bc6f7393e301ba3cd",
-          "author": "Chidiebere Njoku",
-          "description": "Working on machine learning projects in production can be a bit challenging. If you've built models in real-world environments, you know how quickly things get complicated once you step outside the cl",
-          "link": "https://www.freecodecamp.org/news/how-to-standardize-mlops-reporting-and-evaluation-using-an-open-source-python-package/",
-          "publishedOn": "2026-11-23T15:13:31.000Z",
-          "wordCount": 4011,
-          "title": "How to Standardize MLOps Reporting and Evaluation using an Open Source Python Package",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6b9dbd57-7ff7-497d-9b6c-7c5810f2ec81.png"
-        },
-        {
-          "id": "6b0457f1f1e50f6d0a06ec3f",
-          "author": "Manish Shivanandhan",
-          "description": "Enterprise AI traffic is hard to secure because security-relevant information is often inside an otherwise legitimate connection. A developer can send source code to a coding assistant over HTTPS. An",
-          "link": "https://www.freecodecamp.org/news/ai-network-firewalls-for-enterprise-security-architecture/",
-          "publishedOn": "2026-11-23T15:12:49.000Z",
-          "wordCount": 2407,
-          "title": "AI Network Firewalls for Enterprise Security Architecture",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/a1dcbb09-9eb5-4c61-99c3-3da86dd82dea.png"
         }
       ]
     }
