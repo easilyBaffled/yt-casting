@@ -1,10 +1,51 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-02T21:09:35.670Z</id>
+    <id>urn:2026-12-04T00:45:59.998Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-02T21:09:35.670Z</updated>
+    <updated>2026-12-04T00:45:59.998Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[How to Deploy Genkit Apps on Cloudflare Workers]]></title>
+        <id>6b119ff79e7a3c1966d84f64</id>
+        <link href="https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/"/>
+        <updated>2026-12-03T16:59:35.000Z</updated>
+        <summary type="html"><![CDATA[Genkit is an open-source framework built by Google you can use to build AI-powered applications. The framework gives you structured output and tool calling, RAG, streaming, and generative UI. It also]]></summary>
+        <author>
+            <name>Orim Dominic Adah</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[translate3d()]]></title>
+        <id>https://css-tricks.com/?page_id=394943</id>
+        <link href="https://css-tricks.com/almanac/functions/t/translate3d/"/>
+        <updated>2026-12-03T16:26:16.000Z</updated>
+        <summary type="html"><![CDATA[The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes.
+translate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Gabriel Shoyombo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent]]></title>
+        <id>6b118fdc26a8630a01dc18dc</id>
+        <link href="https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/"/>
+        <updated>2026-12-03T15:50:52.000Z</updated>
+        <summary type="html"><![CDATA[An AI agent is an LLM that is given a goal, a set of tools, and the autonomy to decide which tools to use in a loop until the goal is complete. The agent built in this course researches each new sales]]></summary>
+        <author>
+            <name>Beau Carnes</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Math Behind Using LoRA to Fine-Tune LLMs]]></title>
+        <id>6b105e86d822001f7d611b1a</id>
+        <link href="https://www.freecodecamp.org/news/the-math-behind-using-lora-to-fine-tune-llms/"/>
+        <updated>2026-12-02T18:08:06.000Z</updated>
+        <summary type="html"><![CDATA[If you've been following the world of Large Language Models (LLMs), one term you have likely come across is fine-tuning. But what actually happens under the hood? What does it do to the LLM? In this a]]></summary>
+        <author>
+            <name>Dev J. Shah</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How to Use SQLAlchemy ORM to Work with Databases in Python]]></title>
         <id>6b1049f4ae28eaa526daa1aa</id>
@@ -147,16 +188,6 @@ Using light-dark() without getting caught out originally handwritten and publish
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Deploy to Amazon S3 Using GitLab CI/CD and AWS OIDC Without AWS Access Keys]]></title>
-        <id>6b073bc61949010821f01797</id>
-        <link href="https://www.freecodecamp.org/news/how-to-deploy-to-amazon-s3-using-gitlab-ci-cd-and-aws-oidc-without-aws-access-keys/"/>
-        <updated>2026-11-25T19:49:25.000Z</updated>
-        <summary type="html"><![CDATA[When you're learning AWS, Amazon S3 is one of the services you're likely to come across early. Storage is one of the core components of cloud computing, and S3 makes it easy to store and manage files]]></summary>
-        <author>
-            <name>Ijeoma Igboagu</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[RSS Club: Preview Art-Directed Scrollytelling Article]]></title>
         <id>https://css-tricks.com/?p=398743</id>
         <link href="https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/"/>
@@ -177,26 +208,6 @@ RSS Club: Preview Art-Directed Scrollytelling Article originally handwritten and
 Style Queries as Conditional Modifiers originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Kevin Powell</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Set Up and Customize Light and Dark Mode in shadcn with Next.js]]></title>
-        <id>6b06284b7f6906157677974a</id>
-        <link href="https://www.freecodecamp.org/news/how-to-set-up-and-customize-light-and-dark-mode-in-shadcn-with-next-js/"/>
-        <updated>2026-11-25T00:14:03.000Z</updated>
-        <summary type="html"><![CDATA[If you've created a Next.js project with shadcn/ui recently, there's a good chance dark mode is already set up. I noticed this while looking through a fresh project. I opened app/globals.css expecting]]></summary>
-        <author>
-            <name>Ajay Patel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Phishing Attacks Actually Work (And How Developers Can Spot Them)]]></title>
-        <id>6b061084d3cd7eb63b3e05fa</id>
-        <link href="https://www.freecodecamp.org/news/how-phishing-attacks-work/"/>
-        <updated>2026-11-24T22:32:36.000Z</updated>
-        <summary type="html"><![CDATA[Phishing attacks are getting harder to recognize. And no, it isn't just because hackers have become better at hiding spelling mistakes. Some phishing emails now look almost identical to genuine securi]]></summary>
-        <author>
-            <name>Reetain Raina</name>
         </author>
     </entry>
     <entry>
@@ -321,17 +332,6 @@ Beyond 12 Columns: Designing Layouts With Personality originally handwritten and
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[CSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today?]]></title>
-        <id>https://css-tricks.com/?p=396572</id>
-        <link href="https://css-tricks.com/css-using-declarations-just-once/"/>
-        <updated>2026-11-10T16:42:18.000Z</updated>
-        <summary type="html"><![CDATA[Is the technique inspired by the DRY principle by identifying and reducing (if not eliminating) CSS declaration repetition still a relevant optimization strategy?
-CSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today? originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Jens Oliver Meiert</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[A New Community For In-House UX People]]></title>
         <id>https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/</id>
         <link href="https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/"/>
@@ -349,16 +349,6 @@ CSS Optimization: Is Using Declarations Just Once (UDJO) Still Effective Today? 
         <summary type="html"><![CDATA[As LLM chat patterns become more widespread, making them accessible is essential to ensuring everyone can access the information, tools, and opportunities they offer. Drawing on his work improving these interfaces, Eric Bailey shares practical ways to make chat-based experiences on the web more accessible and usable for people who rely on assistive technology.]]></summary>
         <author>
             <name>hello@smashingmagazine.com (Eric Bailey)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Modern CSS Might Make Your Front-End More Complex]]></title>
-        <id>https://smashingmagazine.com/2026/11/modern-css-might-make-your-front-end-more-complex/</id>
-        <link href="https://smashingmagazine.com/2026/11/modern-css-might-make-your-front-end-more-complex/"/>
-        <updated>2026-11-03T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Replacing JavaScript with a modern CSS feature can simplify a piece of code while making the wider application harder to reason about. Gabriel Shoyombo explores what happens when logic is split between CSS and JavaScript, sharing practical guidance to help you keep complexity in check during migration.]]></summary>
-        <author>
-            <name>hello@smashingmagazine.com (Gabriel Shoyombo)</name>
         </author>
     </entry>
 </feed>
