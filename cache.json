@@ -12,12 +12,22 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?p=398723",
+          "author": "Daniel Schwarz",
+          "description": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. \nStrings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/css-text-overflow-strings/",
+          "publishedOn": "2026-12-04T14:58:11.000Z",
+          "wordCount": 2621,
+          "title": "Strings in text-overflow: A Win for Truncated Text!",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/04/ellipses-brackets.jpg"
+        },
+        {
           "id": "https://css-tricks.com/?page_id=394943",
           "author": "Gabriel Shoyombo",
           "description": "The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes.\ntranslate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/almanac/functions/t/translate3d/",
           "publishedOn": "2026-12-03T16:26:16.000Z",
-          "wordCount": 3484,
+          "wordCount": 3485,
           "title": "translate3d()",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
         },
@@ -27,7 +37,7 @@
           "description": "I’m replacing the heading font in a project with a new variable file. Easy enough to register the new font with @font-face right?\n@font-face {\n  font-family: \"NewFont\";\n  src: url(\"./fonts/NewFont-Variable.woff2\") format(\"woff2\") tech(variations);\n  font-display: swap;\n  font-weight: 200 700;\n}\nIt’s declared on …\nExpanded Font Fallbacks originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/expanded-font-fallbacks/",
           "publishedOn": "2026-12-02T15:03:43.000Z",
-          "wordCount": 2186,
+          "wordCount": 2246,
           "title": "Expanded Font Fallbacks",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/02/system-fonts.jpg"
         },
@@ -37,7 +47,7 @@
           "description": "The CSS alpha() function takes a relative color and adds transparency to it.\nalpha() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/almanac/functions/a/alpha/",
           "publishedOn": "2026-12-01T17:39:54.000Z",
-          "wordCount": 2947,
+          "wordCount": 2949,
           "title": "alpha()",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
         },
@@ -47,7 +57,7 @@
           "description": "When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. One scroll, many elements.\nCSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
           "publishedOn": "2026-11-30T14:51:09.000Z",
-          "wordCount": 3133,
+          "wordCount": 3134,
           "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/12/carousel-slides.png"
         },
@@ -57,7 +67,7 @@
           "description": "I honestly hadn't thought about \"getting caught\" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well.\nUsing light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
           "publishedOn": "2026-11-27T16:01:31.000Z",
-          "wordCount": 2535,
+          "wordCount": 2536,
           "title": "Using light-dark() without getting caught out",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/12/candles-lightbulb-1024x512.png"
         },
@@ -67,7 +77,7 @@
           "description": "Hey folks! I’m just so dang excited about this little project I’m working on with long-time author Lee Meyer that I had to share it with you before it goes out.\nWe’re going full 2013-meets-2026 with an art-directed piece that …\nRSS Club: Preview Art-Directed Scrollytelling Article originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/",
           "publishedOn": "2026-11-25T15:32:42.000Z",
-          "wordCount": 1714,
+          "wordCount": 1715,
           "title": "RSS Club: Preview Art-Directed Scrollytelling Article",
           "enclosure": {
             "url": "https://css-tricks.com/wp-content/uploads/2026/11/remix-scroll.mp4",
@@ -82,7 +92,7 @@
           "description": "Where style queries shine is when the condition and the styles need to live in different places, or when one condition needs to affect several things at once: components that keep working, and adapt sensibly, no matter where they end up.\nStyle Queries as Conditional Modifiers originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/css-style-queries-as-conditional-modifiers/",
           "publishedOn": "2026-11-25T14:06:34.000Z",
-          "wordCount": 3483,
+          "wordCount": 3484,
           "title": "Style Queries as Conditional Modifiers",
           "enclosure": {
             "url": "https://css-tricks.com/wp-content/uploads/2026/11/20261116-1529-04.2595129.mp4",
@@ -97,7 +107,7 @@
           "description": "It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users.\nUsing Fallbacks for a Robust Front-End originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/using-frontend-fallbacks/",
           "publishedOn": "2026-11-23T14:21:44.000Z",
-          "wordCount": 3427,
+          "wordCount": 3428,
           "title": "Using Fallbacks for a Robust Front-End",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2021/06/reset-refresh-recycle-default.jpg"
         },
@@ -107,7 +117,7 @@
           "description": "A new resource resurrecting lost web-dev articles and posts:\nThis is an archive of written articles about web development, web design, and web accessibility that once existed on the World Wide Web and which would otherwise be lost to \n…\nDev Material Archive originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/dev-material-archive/",
           "publishedOn": "2026-11-23T14:18:50.000Z",
-          "wordCount": 1910,
+          "wordCount": 1911,
           "title": "Dev Material Archive",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/06/technical-writing.jpg"
         },
@@ -117,7 +127,7 @@
           "description": "Web designer, author, and Stuff & Nonsense founder Andy Clarke has released Standout Designs for the Web, a new e-book that encourages designers to move beyond familiar templates and conventional layouts to create more personality-driven websites.\nThe book draws …\nAndy Clarke answers six questions about Standout Designs for the Web originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/andy-clarke-standout-designs-for-the-web-interview/",
           "publishedOn": "2026-11-20T15:03:47.000Z",
-          "wordCount": 2539,
+          "wordCount": 2540,
           "title": "Andy Clarke answers six questions about Standout Designs for the Web",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/standout-design-thumbmnail.png"
         },
@@ -127,7 +137,7 @@
           "description": "The CSS scroll-state() query, surprisingly, has nothing to do with whether you’re doom-scrolling in a state of existential dread. It does, however, allow you to change the CSS used based on scrolling behavior.\nscroll-state() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/almanac/functions/s/scroll-state/",
           "publishedOn": "2026-11-19T14:57:54.000Z",
-          "wordCount": 3927,
+          "wordCount": 3929,
           "title": "scroll-state()",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
         },
@@ -137,7 +147,7 @@
           "description": "It’s been a… year, huh? I think the most common emoji I’ve seen this year is “Face with Bags Under Eyes” (🫩) and that says a lot. One thing is for sure: the industry we make a living in is …\nWhen Everything Has Changed, What Do We Do Next? originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/when-everything-has-changed/",
           "publishedOn": "2026-11-18T14:55:21.000Z",
-          "wordCount": 4959,
+          "wordCount": 4960,
           "title": "When Everything Has Changed, What Do We Do Next?",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/06/brain-gears.png"
         },
@@ -147,7 +157,7 @@
           "description": "Imagine a CSS karaoke machine that displays a ball bouncing on text that incrementally highlights, based on progress through via speech recognition and running that kind of animation as a single predictable, holistic effect driven by one progress value.\nStaggering Scroll-Driven Animations with animation-range-start originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start/",
           "publishedOn": "2026-11-16T16:47:05.000Z",
-          "wordCount": 3722,
+          "wordCount": 3723,
           "title": "Staggering Scroll-Driven Animations with animation-range-start",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/06/staggered-items.png"
         },
@@ -157,19 +167,9 @@
           "description": "A big ol' roundup of Black Friday deals on front-end courses from the best independent publishers and educators in the business.\n10 Big Ol’ 2027 Black Friday Deals originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/2027-front-end-black-friday-deals/",
           "publishedOn": "2026-11-13T14:05:24.000Z",
-          "wordCount": 2976,
+          "wordCount": 2977,
           "title": "10 Big Ol’ 2027 Black Friday Deals",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/11/education-brackets.jpg"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397598",
-          "author": "Andy Clarke",
-          "description": "Too many websites look alike. They use familiar layouts, repeat the same patterns, and often leave little impression once you’ve moved on. Andy Clarke explores how understanding a company’s story can lead to more distinctive designs, using modular and compound grids to create layouts with character.\nBeyond 12 Columns: Designing Layouts With Personality originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/beyond-12-columns/",
-          "publishedOn": "2026-11-12T16:06:55.000Z",
-          "wordCount": 3751,
-          "title": "Beyond 12 Columns: Designing Layouts With Personality",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/css-tricks-1-8.webp"
         }
       ]
     },
@@ -199,7 +199,7 @@
           "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
           "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
           "publishedOn": "2026-11-30T10:00:00.000Z",
-          "wordCount": 4680,
+          "wordCount": 4694,
           "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
           "enclosure": {
             "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
@@ -244,7 +244,7 @@
           "description": "An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.",
           "link": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
           "publishedOn": "2026-11-12T10:00:00.000Z",
-          "wordCount": 6057,
+          "wordCount": 6060,
           "title": "Should You Actually Add AI To That? A Four-Question Audit For Product Teams",
           "enclosure": {
             "url": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg",
@@ -267,21 +267,6 @@
             "type": "image/jpg"
           },
           "imageUrl": "http://files.smashing.media/articles/ux-insiders-community-in-house-ux-people/ux-insiders-community-in-house-ux-people.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
-          "author": "hello@smashingmagazine.com (Eric Bailey)",
-          "description": "As LLM chat patterns become more widespread, making them accessible is essential to ensuring everyone can access the information, tools, and opportunities they offer. Drawing on his work improving these interfaces, Eric Bailey shares practical ways to make chat-based experiences on the web more accessible and usable for people who rely on assistive technology.",
-          "link": "https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/",
-          "publishedOn": "2026-11-05T13:00:00.000Z",
-          "wordCount": 6877,
-          "title": "Making Immersive LLM Chat Experiences More Accessible",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/making-immersive-llm-chat-experiences-more-accessible/making-immersive-llm-chat-experiences-more-accessible.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/making-immersive-llm-chat-experiences-more-accessible/making-immersive-llm-chat-experiences-more-accessible.jpg"
         }
       ]
     },
@@ -290,6 +275,36 @@
       "feedUrl": "https://www.freecodecamp.org/news/rss/",
       "siteUrl": "https://www.freecodecamp.org/news/",
       "articles": [
+        {
+          "id": "6b12e984073299abb7ab6515",
+          "author": "Shubham Katara",
+          "description": "In this article, you'll learn how to make a multi-model inference serving platform on Kubernetes. You'll serve two models, one with one replica and another with two, on a total of 3 GPUs. You'll use t",
+          "link": "https://www.freecodecamp.org/news/how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback/",
+          "publishedOn": "2026-12-04T16:25:40.000Z",
+          "wordCount": 8783,
+          "title": "How to Build an LLM Traffic-Aware AI Inference Platform on Kubernetes with Prefix-Cache Aware Routing and Openrouter Fallback",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/c0c0a68a-01a5-4372-b4ec-53627ea844dd.png"
+        },
+        {
+          "id": "6b12e0ed768a9caa64ccefe1",
+          "author": "Beau Carnes",
+          "description": "Expo Simulators run iOS and Android simulators on Expo's cloud infrastructure, so you can open them in a browser on Windows or macOS and give AI coding agents access to them. Expo's QA Swarm workflow",
+          "link": "https://www.freecodecamp.org/news/build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents/",
+          "publishedOn": "2026-12-04T15:49:01.000Z",
+          "wordCount": 1640,
+          "title": "Build iOS & Android Apps with Claude Code, Expo, and Parallel AI Agents",
+          "imageUrl": "https://i.ytimg.com/vi/DGDjlGCrHB0/maxresdefault.jpg"
+        },
+        {
+          "id": "6b120e2e36eb2314b84420d5",
+          "author": "Reetain Raina",
+          "description": "If you're building a React app, you may want to make sure it works naturally for users who speak a different language. And this can bring a few unexpected challenges. Take German, for example. A simpl",
+          "link": "https://www.freecodecamp.org/news/localize-react-app-german-i18next/",
+          "publishedOn": "2026-12-04T00:49:50.000Z",
+          "wordCount": 4496,
+          "title": "How to Localize a React App for German-Speaking Users with i18next",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/32329fa7-a72b-46b4-a184-d7f76f76de14.png"
+        },
         {
           "id": "6b119ff79e7a3c1966d84f64",
           "author": "Orim Dominic Adah",
@@ -346,7 +361,7 @@
           "description": "Healthcare data comes from various systems like electronic health records (EHRs), laboratory systems, pharmacies, medical imaging systems, and billing applications. And each system may use different d",
           "link": "https://www.freecodecamp.org/news/how-to-standardize-healthcare-data-using-omop-cdm-and-pyspark/",
           "publishedOn": "2026-12-01T16:43:13.000Z",
-          "wordCount": 4567,
+          "wordCount": 4568,
           "title": "How to Standardize Healthcare Data Using OMOP CDM and PySpark",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/91984fb5-8e94-42ee-99ec-d90ab9bd974c.png"
         },
@@ -359,36 +374,6 @@
           "wordCount": 1616,
           "title": "Learn Cybersecurity for Back End Developers",
           "imageUrl": "https://i.ytimg.com/vi/aFfeYlz90vw/maxresdefault.jpg"
-        },
-        {
-          "id": "6b0e018d2cb66b3df319a012",
-          "author": "Sameer Qaiser",
-          "description": "A while ago I decided to build a password generator just to practice some Python. I fired up the editor, put together a script with the random module, and it worked great: if you give it a length, it",
-          "link": "https://www.freecodecamp.org/news/how-to-build-a-secure-password-generator-with-python/",
-          "publishedOn": "2026-11-30T23:06:53.000Z",
-          "wordCount": 2187,
-          "title": "How to Build a Secure Password Generator with Python",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/7a9cfcd2-adac-49c4-a097-ec862953ab5b.png"
-        },
-        {
-          "id": "6b0d8efba84f8b699f29755c",
-          "author": "Abanoub Kerols",
-          "description": "Authentication is one of those topics that seems like it would be simple. A user submits a username and password, the server verifies the credentials, and the application returns a token. But a secure",
-          "link": "https://www.freecodecamp.org/news/how-to-build-a-production-ready-authentication-authorization-system-with-angular-and-nestjs/",
-          "publishedOn": "2026-11-30T14:58:03.000Z",
-          "wordCount": 16358,
-          "title": "How to Build a Production-Ready Authentication & Authorization System with Angular and NestJS",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/adb9ee17-68b0-475e-ab46-6e023aa1cf7d.png"
-        },
-        {
-          "id": "6b0740e9d9c19e6e465e6cbf",
-          "author": "Shradha Puri",
-          "description": "Have you ever found yourself waking up feeling perfectly normal and then being told by your wearable app that you've slept poorly? And perhaps not only that, but somehow finding yourself starting to f",
-          "link": "https://www.freecodecamp.org/news/how-wearables-can-turn-your-body-into-a-dashboard/",
-          "publishedOn": "2026-11-25T20:11:21.000Z",
-          "wordCount": 3932,
-          "title": "How Wearables Can Turn Your Body Into a Dashboard",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6103d1de-159f-474e-9981-b1c84778c5ff.png"
         }
       ]
     }

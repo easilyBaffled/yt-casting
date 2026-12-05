@@ -1,10 +1,51 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-04T00:45:59.998Z</id>
+    <id>urn:2026-12-05T07:12:11.464Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-04T00:45:59.998Z</updated>
+    <updated>2026-12-05T07:12:11.465Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[How to Build an LLM Traffic-Aware AI Inference Platform on Kubernetes with Prefix-Cache Aware Routing and Openrouter Fallback]]></title>
+        <id>6b12e984073299abb7ab6515</id>
+        <link href="https://www.freecodecamp.org/news/how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback/"/>
+        <updated>2026-12-04T16:25:40.000Z</updated>
+        <summary type="html"><![CDATA[In this article, you'll learn how to make a multi-model inference serving platform on Kubernetes. You'll serve two models, one with one replica and another with two, on a total of 3 GPUs. You'll use t]]></summary>
+        <author>
+            <name>Shubham Katara</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Build iOS & Android Apps with Claude Code, Expo, and Parallel AI Agents]]></title>
+        <id>6b12e0ed768a9caa64ccefe1</id>
+        <link href="https://www.freecodecamp.org/news/build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents/"/>
+        <updated>2026-12-04T15:49:01.000Z</updated>
+        <summary type="html"><![CDATA[Expo Simulators run iOS and Android simulators on Expo's cloud infrastructure, so you can open them in a browser on Windows or macOS and give AI coding agents access to them. Expo's QA Swarm workflow]]></summary>
+        <author>
+            <name>Beau Carnes</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Strings in text-overflow: A Win for Truncated Text!]]></title>
+        <id>https://css-tricks.com/?p=398723</id>
+        <link href="https://css-tricks.com/css-text-overflow-strings/"/>
+        <updated>2026-12-04T14:58:11.000Z</updated>
+        <summary type="html"><![CDATA[What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. 
+Strings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Daniel Schwarz</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Localize a React App for German-Speaking Users with i18next]]></title>
+        <id>6b120e2e36eb2314b84420d5</id>
+        <link href="https://www.freecodecamp.org/news/localize-react-app-german-i18next/"/>
+        <updated>2026-12-04T00:49:50.000Z</updated>
+        <summary type="html"><![CDATA[If you're building a React app, you may want to make sure it works naturally for users who speak a different language. And this can bring a few unexpected challenges. Take German, for example. A simpl]]></summary>
+        <author>
+            <name>Reetain Raina</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How to Deploy Genkit Apps on Cloudflare Workers]]></title>
         <id>6b119ff79e7a3c1966d84f64</id>
@@ -126,26 +167,6 @@ alpha() originally handwritten and published with love on CSS-Tricks. You should
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Build a Secure Password Generator with Python]]></title>
-        <id>6b0e018d2cb66b3df319a012</id>
-        <link href="https://www.freecodecamp.org/news/how-to-build-a-secure-password-generator-with-python/"/>
-        <updated>2026-11-30T23:06:53.000Z</updated>
-        <summary type="html"><![CDATA[A while ago I decided to build a password generator just to practice some Python. I fired up the editor, put together a script with the random module, and it worked great: if you give it a length, it]]></summary>
-        <author>
-            <name>Sameer Qaiser</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Build a Production-Ready Authentication & Authorization System with Angular and NestJS]]></title>
-        <id>6b0d8efba84f8b699f29755c</id>
-        <link href="https://www.freecodecamp.org/news/how-to-build-a-production-ready-authentication-authorization-system-with-angular-and-nestjs/"/>
-        <updated>2026-11-30T14:58:03.000Z</updated>
-        <summary type="html"><![CDATA[Authentication is one of those topics that seems like it would be simple. A user submits a username and password, the server verifies the credentials, and the application returns a token. But a secure]]></summary>
-        <author>
-            <name>Abanoub Kerols</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[CSS timeline-scope: One Scroll, Multiple Carousels]]></title>
         <id>https://css-tricks.com/?p=395601</id>
         <link href="https://css-tricks.com/css-timeline-scope-multiple-carousels/"/>
@@ -175,16 +196,6 @@ CSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and pu
 Using light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Wearables Can Turn Your Body Into a Dashboard]]></title>
-        <id>6b0740e9d9c19e6e465e6cbf</id>
-        <link href="https://www.freecodecamp.org/news/how-wearables-can-turn-your-body-into-a-dashboard/"/>
-        <updated>2026-11-25T20:11:21.000Z</updated>
-        <summary type="html"><![CDATA[Have you ever found yourself waking up feeling perfectly normal and then being told by your wearable app that you've slept poorly? And perhaps not only that, but somehow finding yourself starting to f]]></summary>
-        <author>
-            <name>Shradha Puri</name>
         </author>
     </entry>
     <entry>
@@ -311,17 +322,6 @@ Staggering Scroll-Driven Animations with animation-range-start originally handwr
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Beyond 12 Columns: Designing Layouts With Personality]]></title>
-        <id>https://css-tricks.com/?p=397598</id>
-        <link href="https://css-tricks.com/beyond-12-columns/"/>
-        <updated>2026-11-12T16:06:55.000Z</updated>
-        <summary type="html"><![CDATA[Too many websites look alike. They use familiar layouts, repeat the same patterns, and often leave little impression once you’ve moved on. Andy Clarke explores how understanding a company’s story can lead to more distinctive designs, using modular and compound grids to create layouts with character.
-Beyond 12 Columns: Designing Layouts With Personality originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Andy Clarke</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Should You Actually Add AI To That? A Four-Question Audit For Product Teams]]></title>
         <id>https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/</id>
         <link href="https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/"/>
@@ -339,16 +339,6 @@ Beyond 12 Columns: Designing Layouts With Personality originally handwritten and
         <summary type="html"><![CDATA[We’ve been working on something new! We’ve teamed up for a **new small community** for people doing UX-inside organizations — with weekly calls and a shared library of the business cases, templates, and research plans that have actually worked for other folks. [Jump to details](https://uxinsiders.boagworld.com/).]]></summary>
         <author>
             <name>hello@smashingmagazine.com (Paul Boag)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Making Immersive LLM Chat Experiences More Accessible]]></title>
-        <id>https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/</id>
-        <link href="https://smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/"/>
-        <updated>2026-11-05T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[As LLM chat patterns become more widespread, making them accessible is essential to ensuring everyone can access the information, tools, and opportunities they offer. Drawing on his work improving these interfaces, Eric Bailey shares practical ways to make chat-based experiences on the web more accessible and usable for people who rely on assistive technology.]]></summary>
-        <author>
-            <name>hello@smashingmagazine.com (Eric Bailey)</name>
         </author>
     </entry>
 </feed>
