@@ -199,7 +199,7 @@
           "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
           "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
           "publishedOn": "2026-11-30T10:00:00.000Z",
-          "wordCount": 4694,
+          "wordCount": 4680,
           "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
           "enclosure": {
             "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
@@ -244,7 +244,7 @@
           "description": "An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.",
           "link": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
           "publishedOn": "2026-11-12T10:00:00.000Z",
-          "wordCount": 6060,
+          "wordCount": 6057,
           "title": "Should You Actually Add AI To That? A Four-Question Audit For Product Teams",
           "enclosure": {
             "url": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg",
@@ -252,21 +252,6 @@
             "type": "image/jpg"
           },
           "imageUrl": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg"
-        },
-        {
-          "id": "https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/",
-          "author": "hello@smashingmagazine.com (Paul Boag)",
-          "description": "We’ve been working on something new! We’ve teamed up for a **new small community** for people doing UX-inside organizations — with weekly calls and a shared library of the business cases, templates, and research plans that have actually worked for other folks. [Jump to details](https://uxinsiders.boagworld.com/).",
-          "link": "https://smashingmagazine.com/2026/11/ux-insiders-community-in-house-ux-people/",
-          "publishedOn": "2026-11-06T08:00:00.000Z",
-          "wordCount": 3433,
-          "title": "A New Community For In-House UX People",
-          "enclosure": {
-            "url": "http://files.smashing.media/articles/ux-insiders-community-in-house-ux-people/ux-insiders-community-in-house-ux-people.jpg",
-            "length": "0",
-            "type": "image/jpg"
-          },
-          "imageUrl": "http://files.smashing.media/articles/ux-insiders-community-in-house-ux-people/ux-insiders-community-in-house-ux-people.jpg"
         }
       ]
     },
@@ -331,7 +316,7 @@
           "description": "If you've been following the world of Large Language Models (LLMs), one term you have likely come across is fine-tuning. But what actually happens under the hood? What does it do to the LLM? In this a",
           "link": "https://www.freecodecamp.org/news/the-math-behind-using-lora-to-fine-tune-llms/",
           "publishedOn": "2026-12-02T18:08:06.000Z",
-          "wordCount": 4899,
+          "wordCount": 4901,
           "title": "The Math Behind Using LoRA to Fine-Tune LLMs",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6eb87488-ad56-4063-a57d-c5c19e4d9dcf.png"
         },
@@ -361,7 +346,7 @@
           "description": "Healthcare data comes from various systems like electronic health records (EHRs), laboratory systems, pharmacies, medical imaging systems, and billing applications. And each system may use different d",
           "link": "https://www.freecodecamp.org/news/how-to-standardize-healthcare-data-using-omop-cdm-and-pyspark/",
           "publishedOn": "2026-12-01T16:43:13.000Z",
-          "wordCount": 4568,
+          "wordCount": 4635,
           "title": "How to Standardize Healthcare Data Using OMOP CDM and PySpark",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/91984fb5-8e94-42ee-99ec-d90ab9bd974c.png"
         },
