@@ -199,7 +199,7 @@
           "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
           "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
           "publishedOn": "2026-11-30T10:00:00.000Z",
-          "wordCount": 4680,
+          "wordCount": 4693,
           "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
           "enclosure": {
             "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
@@ -244,7 +244,7 @@
           "description": "An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.",
           "link": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
           "publishedOn": "2026-11-12T10:00:00.000Z",
-          "wordCount": 6057,
+          "wordCount": 6071,
           "title": "Should You Actually Add AI To That? A Four-Question Audit For Product Teams",
           "enclosure": {
             "url": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg",
@@ -286,7 +286,7 @@
           "description": "If you're building a React app, you may want to make sure it works naturally for users who speak a different language. And this can bring a few unexpected challenges. Take German, for example. A simpl",
           "link": "https://www.freecodecamp.org/news/localize-react-app-german-i18next/",
           "publishedOn": "2026-12-04T00:49:50.000Z",
-          "wordCount": 4496,
+          "wordCount": 4494,
           "title": "How to Localize a React App for German-Speaking Users with i18next",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/32329fa7-a72b-46b4-a184-d7f76f76de14.png"
         },
@@ -296,7 +296,7 @@
           "description": "Genkit is an open-source framework built by Google you can use to build AI-powered applications. The framework gives you structured output and tool calling, RAG, streaming, and generative UI. It also",
           "link": "https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/",
           "publishedOn": "2026-12-03T16:59:35.000Z",
-          "wordCount": 4942,
+          "wordCount": 4974,
           "title": "How to Deploy Genkit Apps on Cloudflare Workers",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/21a033d6-82eb-4db5-9a72-29429eee09fd.png"
         },
@@ -306,7 +306,7 @@
           "description": "An AI agent is an LLM that is given a goal, a set of tools, and the autonomy to decide which tools to use in a loop until the goal is complete. The agent built in this course researches each new sales",
           "link": "https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/",
           "publishedOn": "2026-12-03T15:50:52.000Z",
-          "wordCount": 1644,
+          "wordCount": 1650,
           "title": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent",
           "imageUrl": "https://i.ytimg.com/vi/5tigibIvyFo/maxresdefault.jpg"
         },
@@ -316,7 +316,7 @@
           "description": "If you've been following the world of Large Language Models (LLMs), one term you have likely come across is fine-tuning. But what actually happens under the hood? What does it do to the LLM? In this a",
           "link": "https://www.freecodecamp.org/news/the-math-behind-using-lora-to-fine-tune-llms/",
           "publishedOn": "2026-12-02T18:08:06.000Z",
-          "wordCount": 4901,
+          "wordCount": 4899,
           "title": "The Math Behind Using LoRA to Fine-Tune LLMs",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6eb87488-ad56-4063-a57d-c5c19e4d9dcf.png"
         },
