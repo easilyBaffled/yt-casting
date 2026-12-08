@@ -12,12 +12,22 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?p=398876",
+          "author": "Temani Afif",
+          "description": "In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes!\nLet’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/random-css-shapes/",
+          "publishedOn": "2026-12-07T15:08:32.000Z",
+          "wordCount": 3965,
+          "title": "Let’s Create random() CSS Shapes",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/blue-gradient-wavy-edge.png"
+        },
+        {
           "id": "https://css-tricks.com/?p=398723",
           "author": "Daniel Schwarz",
           "description": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. \nStrings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/css-text-overflow-strings/",
           "publishedOn": "2026-12-04T14:58:11.000Z",
-          "wordCount": 2621,
+          "wordCount": 2660,
           "title": "Strings in text-overflow: A Win for Truncated Text!",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/04/ellipses-brackets.jpg"
         },
@@ -160,16 +170,6 @@
           "wordCount": 3723,
           "title": "Staggering Scroll-Driven Animations with animation-range-start",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/06/staggered-items.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397800",
-          "author": "Geoff Graham",
-          "description": "A big ol' roundup of Black Friday deals on front-end courses from the best independent publishers and educators in the business.\n10 Big Ol’ 2027 Black Friday Deals originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/2027-front-end-black-friday-deals/",
-          "publishedOn": "2026-11-13T14:05:24.000Z",
-          "wordCount": 2977,
-          "title": "10 Big Ol’ 2027 Black Friday Deals",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/11/education-brackets.jpg"
         }
       ]
     },
@@ -199,7 +199,7 @@
           "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
           "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
           "publishedOn": "2026-11-30T10:00:00.000Z",
-          "wordCount": 4693,
+          "wordCount": 4794,
           "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
           "enclosure": {
             "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
@@ -244,7 +244,7 @@
           "description": "An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.",
           "link": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
           "publishedOn": "2026-11-12T10:00:00.000Z",
-          "wordCount": 6071,
+          "wordCount": 6069,
           "title": "Should You Actually Add AI To That? A Four-Question Audit For Product Teams",
           "enclosure": {
             "url": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg",
@@ -261,6 +261,36 @@
       "siteUrl": "https://www.freecodecamp.org/news/",
       "articles": [
         {
+          "id": "6b1738fad14f0ce59994ecc5",
+          "author": "Karan Pratap Singh",
+          "description": "When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di",
+          "link": "https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/",
+          "publishedOn": "2026-12-07T22:53:45.000Z",
+          "wordCount": 8054,
+          "title": "How to Build a Container Runtime in Go",
+          "imageUrl": "https://cdn.freecodecamp.org/platform/universal/fcc_meta_1920X1080-indigo.png"
+        },
+        {
+          "id": "6b16c8faf6b7d6fe39c7f860",
+          "author": "Daria Filozop",
+          "description": "Hi! I'm Daria, and I'm back with another data visualization pet project. In my previous tutorial, I built a university ranking dashboard that you can check out here. This time, I wanted to try somethi",
+          "link": "https://www.freecodecamp.org/news/how-to-build-a-retro-dashboard-with-webdatarocks-highcharts-and-pure-css/",
+          "publishedOn": "2026-12-07T14:55:53.000Z",
+          "wordCount": 4143,
+          "title": "How to Build a Retro Dashboard with WebDataRocks, Highcharts, and Pure CSS",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/b6238f75-cd64-491c-ba68-63193cf2004e.png"
+        },
+        {
+          "id": "6b16c80352129e28ee2b8462",
+          "author": "Furqan Ashraf",
+          "description": "If you own a domain that sends email, whether it's for a company, an app that sends password resets and receipts, or a personal website, DMARC is one way to keep email that pretends to come from your",
+          "link": "https://www.freecodecamp.org/news/dmarc-rfc-9989-changes/",
+          "publishedOn": "2026-12-07T14:51:47.000Z",
+          "wordCount": 6986,
+          "title": "What Changed in DMARC in 2026? How to Update Your Records for RFC 9989",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/35108b2f-fd6f-4ec5-bdd6-e4b8478af772.png"
+        },
+        {
           "id": "6b12e984073299abb7ab6515",
           "author": "Shubham Katara",
           "description": "In this article, you'll learn how to make a multi-model inference serving platform on Kubernetes. You'll serve two models, one with one replica and another with two, on a total of 3 GPUs. You'll use t",
@@ -276,7 +306,7 @@
           "description": "Expo Simulators run iOS and Android simulators on Expo's cloud infrastructure, so you can open them in a browser on Windows or macOS and give AI coding agents access to them. Expo's QA Swarm workflow",
           "link": "https://www.freecodecamp.org/news/build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents/",
           "publishedOn": "2026-12-04T15:49:01.000Z",
-          "wordCount": 1640,
+          "wordCount": 1644,
           "title": "Build iOS & Android Apps with Claude Code, Expo, and Parallel AI Agents",
           "imageUrl": "https://i.ytimg.com/vi/DGDjlGCrHB0/maxresdefault.jpg"
         },
@@ -286,7 +316,7 @@
           "description": "If you're building a React app, you may want to make sure it works naturally for users who speak a different language. And this can bring a few unexpected challenges. Take German, for example. A simpl",
           "link": "https://www.freecodecamp.org/news/localize-react-app-german-i18next/",
           "publishedOn": "2026-12-04T00:49:50.000Z",
-          "wordCount": 4494,
+          "wordCount": 4496,
           "title": "How to Localize a React App for German-Speaking Users with i18next",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/32329fa7-a72b-46b4-a184-d7f76f76de14.png"
         },
@@ -296,7 +326,7 @@
           "description": "Genkit is an open-source framework built by Google you can use to build AI-powered applications. The framework gives you structured output and tool calling, RAG, streaming, and generative UI. It also",
           "link": "https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/",
           "publishedOn": "2026-12-03T16:59:35.000Z",
-          "wordCount": 4974,
+          "wordCount": 4942,
           "title": "How to Deploy Genkit Apps on Cloudflare Workers",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/21a033d6-82eb-4db5-9a72-29429eee09fd.png"
         },
@@ -306,7 +336,7 @@
           "description": "An AI agent is an LLM that is given a goal, a set of tools, and the autonomy to decide which tools to use in a loop until the goal is complete. The agent built in this course researches each new sales",
           "link": "https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/",
           "publishedOn": "2026-12-03T15:50:52.000Z",
-          "wordCount": 1650,
+          "wordCount": 1642,
           "title": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent",
           "imageUrl": "https://i.ytimg.com/vi/5tigibIvyFo/maxresdefault.jpg"
         },
@@ -329,36 +359,6 @@
           "wordCount": 3198,
           "title": "How to Use SQLAlchemy ORM to Work with Databases in Python",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/280fa6d1-8f81-4073-9ce0-4748bc308a83.png"
-        },
-        {
-          "id": "6b0efd53f95e25e6b6366733",
-          "author": "Reetain Raina",
-          "description": "Developers spend a lot of time making sure their code is secure. They check dependencies, fix vulnerabilities, review pull requests, and try to catch anything that could put their applications at risk",
-          "link": "https://www.freecodecamp.org/news/social-engineering-attacks-developers/",
-          "publishedOn": "2026-12-01T17:01:07.000Z",
-          "wordCount": 5403,
-          "title": "How Social Engineering Attacks work and How to Defend Against Them",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/7f7ae38b-b209-4d2f-8e21-dedd40aaaba4.png"
-        },
-        {
-          "id": "6b0ef9214de318dc98dd0ba7",
-          "author": "Lakshmi Mahabaleshwara",
-          "description": "Healthcare data comes from various systems like electronic health records (EHRs), laboratory systems, pharmacies, medical imaging systems, and billing applications. And each system may use different d",
-          "link": "https://www.freecodecamp.org/news/how-to-standardize-healthcare-data-using-omop-cdm-and-pyspark/",
-          "publishedOn": "2026-12-01T16:43:13.000Z",
-          "wordCount": 4635,
-          "title": "How to Standardize Healthcare Data Using OMOP CDM and PySpark",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/91984fb5-8e94-42ee-99ec-d90ab9bd974c.png"
-        },
-        {
-          "id": "6b0eec38d8ddb3a3496c77d9",
-          "author": "Beau Carnes",
-          "description": "STRIDE is a checklist for spotting what could go wrong in an application at design time, and the OWASP Top 10 is a shared list of the web vulnerabilities that developers most often release into live a",
-          "link": "https://www.freecodecamp.org/news/learn-cybersecurity-for-back-end-developers/",
-          "publishedOn": "2026-12-01T15:48:08.000Z",
-          "wordCount": 1616,
-          "title": "Learn Cybersecurity for Back End Developers",
-          "imageUrl": "https://i.ytimg.com/vi/aFfeYlz90vw/maxresdefault.jpg"
         }
       ]
     }
