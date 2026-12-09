@@ -12,6 +12,16 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?post_type=newsletters&p=398903",
+          "author": "Geoff Graham",
+          "description": "Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t necessarily suppress the desire to learn how to code, a stance that’s slightly more hopeful than others. And Kevin’s right, there have been many different pathways to learning how to code over the years, and this is just another one. Mine was Myspace. Anyway, regardless of what your front-end learning path looks like, this issue of What’s !important is pretty stacked and definitely for you!\nWhat’s !important Newsletter #23 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/newsletter/whats-important-23/",
+          "publishedOn": "2026-12-08T14:45:43.000Z",
+          "wordCount": 2925,
+          "title": "What’s !important Newsletter #23",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/native-1200x600@2x-css-tricks-2-1024x512.png"
+        },
+        {
           "id": "https://css-tricks.com/?p=398876",
           "author": "Temani Afif",
           "description": "In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes!\nLet’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -112,6 +122,16 @@
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/10/container-style-queries.png"
         },
         {
+          "id": "https://css-tricks.com/?post_type=newsletters&p=398637",
+          "author": "Geoff Graham",
+          "description": "Black Friday. Not a happy-sounding name, but…deals, you know? Geoff already put a Black Friday 2026 Deals post together almost two weeks ago, but I always do a last-minute sweep for things to put in the newsletter, so before we get into it, I’ll link to a few deals that I saw while scanning my go-to blogs. Enjoy!\nWhat’s !important Newsletter #22 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/newsletter/whats-important-22/",
+          "publishedOn": "2026-11-23T19:33:31.000Z",
+          "wordCount": 2636,
+          "title": "What’s !important Newsletter #22",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/1-1-1024x664.png"
+        },
+        {
           "id": "https://css-tricks.com/?p=396490",
           "author": "Steve Frenzel",
           "description": "It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users.\nUsing Fallbacks for a Robust Front-End originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -150,26 +170,6 @@
           "wordCount": 3929,
           "title": "scroll-state()",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
-        },
-        {
-          "id": "https://css-tricks.com/?p=398054",
-          "author": "Andy Bell",
-          "description": "It’s been a… year, huh? I think the most common emoji I’ve seen this year is “Face with Bags Under Eyes” (🫩) and that says a lot. One thing is for sure: the industry we make a living in is …\nWhen Everything Has Changed, What Do We Do Next? originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/when-everything-has-changed/",
-          "publishedOn": "2026-11-18T14:55:21.000Z",
-          "wordCount": 4960,
-          "title": "When Everything Has Changed, What Do We Do Next?",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/06/brain-gears.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=395816",
-          "author": "Lee Meyer",
-          "description": "Imagine a CSS karaoke machine that displays a ball bouncing on text that incrementally highlights, based on progress through via speech recognition and running that kind of animation as a single predictable, holistic effect driven by one progress value.\nStaggering Scroll-Driven Animations with animation-range-start originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start/",
-          "publishedOn": "2026-11-16T16:47:05.000Z",
-          "wordCount": 3723,
-          "title": "Staggering Scroll-Driven Animations with animation-range-start",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/06/staggered-items.png"
         }
       ]
     },
@@ -179,12 +179,27 @@
       "siteUrl": "https://www.smashingmagazine.com/",
       "articles": [
         {
+          "id": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+          "author": "hello@smashingmagazine.com (Luke Murphy)",
+          "description": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
+          "link": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+          "publishedOn": "2026-12-08T10:00:00.000Z",
+          "wordCount": 4925,
+          "title": "How To Make Your Design System Documentation AI-Ready",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/how-make-design-system-documentation-ai-ready.jpg"
+        },
+        {
           "id": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
           "author": "hello@smashingmagazine.com (Naima Nasrullah)",
           "description": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
           "link": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
           "publishedOn": "2026-12-01T10:00:00.000Z",
-          "wordCount": 6223,
+          "wordCount": 6241,
           "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
           "enclosure": {
             "url": "http://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg",
@@ -199,7 +214,7 @@
           "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
           "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
           "publishedOn": "2026-11-30T10:00:00.000Z",
-          "wordCount": 4794,
+          "wordCount": 4701,
           "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
           "enclosure": {
             "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
@@ -214,7 +229,7 @@
           "description": "Roll up your sleeves! Meet shiny new [AI 2027 Conference](https://smashingconf.com/ai-2027-conference), a friendly online conference on AI-ready design systems, AI + Figma and AI design patterns. What to expect in 2027 and where teams are getting AI right. [Jump to tickets.](https://smashingconf.com/ai-2027-conference/registration)",
           "link": "https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/",
           "publishedOn": "2026-11-17T12:00:00.000Z",
-          "wordCount": 4651,
+          "wordCount": 4669,
           "title": "Meet AI 2027 Conference (Dec 1)",
           "enclosure": {
             "url": "http://files.smashing.media/articles/ai-conf/ai-conf-powered-by.png",
@@ -229,7 +244,7 @@
           "description": "AI has sped up how teams design and build, but quality assurance (QA) testing hasn’t kept pace, and the web may be getting less accessible. Drawing on new research, Andrew Chung explains what separates the teams whose accessibility efforts are keeping up, and how to embed human judgment into AI-enabled workflows without slowing delivery.",
           "link": "https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/",
           "publishedOn": "2026-11-17T08:00:00.000Z",
-          "wordCount": 4437,
+          "wordCount": 4455,
           "title": "AI Sped Up The Build: How Can Accessibility Testing Keep Up?",
           "enclosure": {
             "url": "http://files.smashing.media/articles/ai-sped-up-build-how-can-accessibility-testing-keep-up/ai-sped-up-build-how-can-accessibility-testing-keep-up.jpg",
@@ -244,7 +259,7 @@
           "description": "An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.",
           "link": "https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/",
           "publishedOn": "2026-11-12T10:00:00.000Z",
-          "wordCount": 6069,
+          "wordCount": 6083,
           "title": "Should You Actually Add AI To That? A Four-Question Audit For Product Teams",
           "enclosure": {
             "url": "http://files.smashing.media/articles/should-you-add-au-audit-product-teams/should-you-add-ai-audit-product-teams.jpg",
@@ -261,14 +276,64 @@
       "siteUrl": "https://www.freecodecamp.org/news/",
       "articles": [
         {
+          "id": "6b1855f7be1b12ad83f67867",
+          "author": "Dami Oshun",
+          "description": "If your agent has ever forgotten one of your earlier requirements, then you'll know how much of a pain it is to have to repeat yourself. You could just paste the instruction back into the chat to remi",
+          "link": "https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents/",
+          "publishedOn": "2026-12-08T19:09:42.000Z",
+          "wordCount": 4577,
+          "title": "How to Manage Context for Long-Running AI Agents",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/0ff26382-5886-4157-8fa1-fd963132532e.png"
+        },
+        {
+          "id": "6b1855a920b23b157a1df3bf",
+          "author": "Gidudu Nicholas",
+          "description": "Every Flutter app I have written starts the same way. The first import in almost every file is import 'package:flutter/material.dart';, and I've never thought twice about it. Then the Flutter team ann",
+          "link": "https://www.freecodecamp.org/news/material-and-cupertino-decoupling-in-flutter-migrate-without-breaking-dependencies/",
+          "publishedOn": "2026-12-08T19:08:25.000Z",
+          "wordCount": 4048,
+          "title": "Material and Cupertino Decoupling in Flutter: How to Migrate Without Breaking Your Dependencies",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/b6bb83ff-f6ac-4d27-a151-88e936fdc7e0.png"
+        },
+        {
+          "id": "6b1854af2d49eaf3aac6cbbf",
+          "author": "Ophy Boamah",
+          "description": "As a web developer, you've likely been asked if you can make certain elements animate as users scroll your website. In the past, you would normally use a JavaScript library to do this. But now you can",
+          "link": "https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/",
+          "publishedOn": "2026-12-08T19:04:15.000Z",
+          "wordCount": 5785,
+          "title": "How to Debug Scroll-Driven Animations with Chrome DevTools AI assistance",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/4d23b9eb-fc69-420f-8fce-e6fe7f7c7799.png"
+        },
+        {
+          "id": "6b185418846a264a743b33c2",
+          "author": "Anna Muzykina",
+          "description": "If you find it hard to imagine that you can build and deploy a full-stack app in 10 minutes with a working back-end, then this tutorial is for you. Here, we'll work through a practical example and bui",
+          "link": "https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system/",
+          "publishedOn": "2026-12-08T19:01:44.000Z",
+          "wordCount": 7263,
+          "title": "How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/3d0a7eac-8080-468f-ba8f-987e00bf7a00.png"
+        },
+        {
+          "id": "6b1842222961247607cd089b",
+          "author": "Chidera Humphrey",
+          "description": "Job boards allow you to search through their listings for a role that you like and want to apply for. They often do this with a plain old keyword search or the relatively new vector (semantic) search.",
+          "link": "https://www.freecodecamp.org/news/build-job-search-engine-postgresql-pgvector/",
+          "publishedOn": "2026-12-08T17:45:06.000Z",
+          "wordCount": 5640,
+          "title": "How to Build a Job Search Engine with PostgreSQL and pgvector",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/8feae372-3192-4bf9-89f6-b80d8d5c7b4b.png"
+        },
+        {
           "id": "6b1738fad14f0ce59994ecc5",
           "author": "Karan Pratap Singh",
           "description": "When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di",
           "link": "https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/",
           "publishedOn": "2026-12-07T22:53:45.000Z",
-          "wordCount": 8054,
+          "wordCount": 8062,
           "title": "How to Build a Container Runtime in Go",
-          "imageUrl": "https://cdn.freecodecamp.org/platform/universal/fcc_meta_1920X1080-indigo.png"
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/e31e4b50-e559-432a-bd28-bfe03199c745.png"
         },
         {
           "id": "6b16c8faf6b7d6fe39c7f860",
@@ -309,56 +374,6 @@
           "wordCount": 1644,
           "title": "Build iOS & Android Apps with Claude Code, Expo, and Parallel AI Agents",
           "imageUrl": "https://i.ytimg.com/vi/DGDjlGCrHB0/maxresdefault.jpg"
-        },
-        {
-          "id": "6b120e2e36eb2314b84420d5",
-          "author": "Reetain Raina",
-          "description": "If you're building a React app, you may want to make sure it works naturally for users who speak a different language. And this can bring a few unexpected challenges. Take German, for example. A simpl",
-          "link": "https://www.freecodecamp.org/news/localize-react-app-german-i18next/",
-          "publishedOn": "2026-12-04T00:49:50.000Z",
-          "wordCount": 4496,
-          "title": "How to Localize a React App for German-Speaking Users with i18next",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/32329fa7-a72b-46b4-a184-d7f76f76de14.png"
-        },
-        {
-          "id": "6b119ff79e7a3c1966d84f64",
-          "author": "Orim Dominic Adah",
-          "description": "Genkit is an open-source framework built by Google you can use to build AI-powered applications. The framework gives you structured output and tool calling, RAG, streaming, and generative UI. It also",
-          "link": "https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/",
-          "publishedOn": "2026-12-03T16:59:35.000Z",
-          "wordCount": 4942,
-          "title": "How to Deploy Genkit Apps on Cloudflare Workers",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/21a033d6-82eb-4db5-9a72-29429eee09fd.png"
-        },
-        {
-          "id": "6b118fdc26a8630a01dc18dc",
-          "author": "Beau Carnes",
-          "description": "An AI agent is an LLM that is given a goal, a set of tools, and the autonomy to decide which tools to use in a loop until the goal is complete. The agent built in this course researches each new sales",
-          "link": "https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/",
-          "publishedOn": "2026-12-03T15:50:52.000Z",
-          "wordCount": 1642,
-          "title": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent",
-          "imageUrl": "https://i.ytimg.com/vi/5tigibIvyFo/maxresdefault.jpg"
-        },
-        {
-          "id": "6b105e86d822001f7d611b1a",
-          "author": "Dev J. Shah",
-          "description": "If you've been following the world of Large Language Models (LLMs), one term you have likely come across is fine-tuning. But what actually happens under the hood? What does it do to the LLM? In this a",
-          "link": "https://www.freecodecamp.org/news/the-math-behind-using-lora-to-fine-tune-llms/",
-          "publishedOn": "2026-12-02T18:08:06.000Z",
-          "wordCount": 4899,
-          "title": "The Math Behind Using LoRA to Fine-Tune LLMs",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6eb87488-ad56-4063-a57d-c5c19e4d9dcf.png"
-        },
-        {
-          "id": "6b1049f4ae28eaa526daa1aa",
-          "author": "Bala Priya C",
-          "description": "Python applications often store their data in relational databases. When you write the SQL yourself, you also have to turn rows into objects, link related records, and protect queries against SQL inje",
-          "link": "https://www.freecodecamp.org/news/how-to-use-sqlalchemy-orm-to-work-with-databases-in-python/",
-          "publishedOn": "2026-12-02T16:40:20.000Z",
-          "wordCount": 3198,
-          "title": "How to Use SQLAlchemy ORM to Work with Databases in Python",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/280fa6d1-8f81-4073-9ce0-4748bc308a83.png"
         }
       ]
     }
