@@ -12,12 +12,22 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?page_id=394722",
+          "author": "Sunkanmi Fafowora",
+          "description": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page.\n::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
+          "publishedOn": "2026-12-10T15:11:28.000Z",
+          "wordCount": 3467,
+          "title": "::highlight()",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
+        },
+        {
           "id": "https://css-tricks.com/?p=396696",
           "author": "Preethi",
           "description": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past.\n7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/7-css-features-for-concise-code/",
           "publishedOn": "2026-12-09T15:05:36.000Z",
-          "wordCount": 3177,
+          "wordCount": 3195,
           "title": "7 CSS Features I Use For Writing Concise Code",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2024/07/css-squeeze.png"
         },
@@ -27,7 +37,7 @@
           "description": "Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t necessarily suppress the desire to learn how to code, a stance that’s slightly more hopeful than others. And Kevin’s right, there have been many different pathways to learning how to code over the years, and this is just another one. Mine was Myspace. Anyway, regardless of what your front-end learning path looks like, this issue of What’s !important is pretty stacked and definitely for you!\nWhat’s !important Newsletter #23 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/newsletter/whats-important-23/",
           "publishedOn": "2026-12-08T14:45:43.000Z",
-          "wordCount": 2925,
+          "wordCount": 2937,
           "title": "What’s !important Newsletter #23",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/native-1200x600@2x-css-tricks-2-1024x512.png"
         },
@@ -37,7 +47,7 @@
           "description": "In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes!\nLet’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/random-css-shapes/",
           "publishedOn": "2026-12-07T15:08:32.000Z",
-          "wordCount": 3965,
+          "wordCount": 3977,
           "title": "Let’s Create random() CSS Shapes",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/blue-gradient-wavy-edge.png"
         },
@@ -47,7 +57,7 @@
           "description": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. \nStrings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/css-text-overflow-strings/",
           "publishedOn": "2026-12-04T14:58:11.000Z",
-          "wordCount": 2660,
+          "wordCount": 2678,
           "title": "Strings in text-overflow: A Win for Truncated Text!",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/04/ellipses-brackets.jpg"
         },
@@ -57,7 +67,7 @@
           "description": "The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes.\ntranslate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/almanac/functions/t/translate3d/",
           "publishedOn": "2026-12-03T16:26:16.000Z",
-          "wordCount": 3485,
+          "wordCount": 3504,
           "title": "translate3d()",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
         },
@@ -67,7 +77,7 @@
           "description": "I’m replacing the heading font in a project with a new variable file. Easy enough to register the new font with @font-face right?\n@font-face {\n  font-family: \"NewFont\";\n  src: url(\"./fonts/NewFont-Variable.woff2\") format(\"woff2\") tech(variations);\n  font-display: swap;\n  font-weight: 200 700;\n}\nIt’s declared on …\nExpanded Font Fallbacks originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/expanded-font-fallbacks/",
           "publishedOn": "2026-12-02T15:03:43.000Z",
-          "wordCount": 2246,
+          "wordCount": 2264,
           "title": "Expanded Font Fallbacks",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/02/system-fonts.jpg"
         },
@@ -77,7 +87,7 @@
           "description": "The CSS alpha() function takes a relative color and adds transparency to it.\nalpha() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/almanac/functions/a/alpha/",
           "publishedOn": "2026-12-01T17:39:54.000Z",
-          "wordCount": 2949,
+          "wordCount": 2968,
           "title": "alpha()",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
         },
@@ -87,7 +97,7 @@
           "description": "When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. One scroll, many elements.\nCSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
           "publishedOn": "2026-11-30T14:51:09.000Z",
-          "wordCount": 3134,
+          "wordCount": 3146,
           "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/12/carousel-slides.png"
         },
@@ -97,7 +107,7 @@
           "description": "I honestly hadn't thought about \"getting caught\" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well.\nUsing light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
           "publishedOn": "2026-11-27T16:01:31.000Z",
-          "wordCount": 2536,
+          "wordCount": 2554,
           "title": "Using light-dark() without getting caught out",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/12/candles-lightbulb-1024x512.png"
         },
@@ -107,7 +117,7 @@
           "description": "Hey folks! I’m just so dang excited about this little project I’m working on with long-time author Lee Meyer that I had to share it with you before it goes out.\nWe’re going full 2013-meets-2026 with an art-directed piece that …\nRSS Club: Preview Art-Directed Scrollytelling Article originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/",
           "publishedOn": "2026-11-25T15:32:42.000Z",
-          "wordCount": 1715,
+          "wordCount": 1733,
           "title": "RSS Club: Preview Art-Directed Scrollytelling Article",
           "enclosure": {
             "url": "https://css-tricks.com/wp-content/uploads/2026/11/remix-scroll.mp4",
@@ -122,7 +132,7 @@
           "description": "Where style queries shine is when the condition and the styles need to live in different places, or when one condition needs to affect several things at once: components that keep working, and adapt sensibly, no matter where they end up.\nStyle Queries as Conditional Modifiers originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/css-style-queries-as-conditional-modifiers/",
           "publishedOn": "2026-11-25T14:06:34.000Z",
-          "wordCount": 3484,
+          "wordCount": 3496,
           "title": "Style Queries as Conditional Modifiers",
           "enclosure": {
             "url": "https://css-tricks.com/wp-content/uploads/2026/11/20261116-1529-04.2595129.mp4",
@@ -137,7 +147,7 @@
           "description": "Black Friday. Not a happy-sounding name, but…deals, you know? Geoff already put a Black Friday 2026 Deals post together almost two weeks ago, but I always do a last-minute sweep for things to put in the newsletter, so before we get into it, I’ll link to a few deals that I saw while scanning my go-to blogs. Enjoy!\nWhat’s !important Newsletter #22 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/newsletter/whats-important-22/",
           "publishedOn": "2026-11-23T19:33:31.000Z",
-          "wordCount": 2636,
+          "wordCount": 2648,
           "title": "What’s !important Newsletter #22",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/1-1-1024x664.png"
         },
@@ -147,7 +157,7 @@
           "description": "It’s important to use fallbacks to build a robust front end, either to quietly and discreetly avoid the error or to communicate it to our users.\nUsing Fallbacks for a Robust Front-End originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/using-frontend-fallbacks/",
           "publishedOn": "2026-11-23T14:21:44.000Z",
-          "wordCount": 3428,
+          "wordCount": 3446,
           "title": "Using Fallbacks for a Robust Front-End",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2021/06/reset-refresh-recycle-default.jpg"
         },
@@ -157,19 +167,9 @@
           "description": "A new resource resurrecting lost web-dev articles and posts:\nThis is an archive of written articles about web development, web design, and web accessibility that once existed on the World Wide Web and which would otherwise be lost to \n…\nDev Material Archive originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
           "link": "https://css-tricks.com/dev-material-archive/",
           "publishedOn": "2026-11-23T14:18:50.000Z",
-          "wordCount": 1911,
+          "wordCount": 1929,
           "title": "Dev Material Archive",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/06/technical-writing.jpg"
-        },
-        {
-          "id": "https://css-tricks.com/?p=397535",
-          "author": "Geoff Graham",
-          "description": "Web designer, author, and Stuff & Nonsense founder Andy Clarke has released Standout Designs for the Web, a new e-book that encourages designers to move beyond familiar templates and conventional layouts to create more personality-driven websites.\nThe book draws …\nAndy Clarke answers six questions about Standout Designs for the Web originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/andy-clarke-standout-designs-for-the-web-interview/",
-          "publishedOn": "2026-11-20T15:03:47.000Z",
-          "wordCount": 2540,
-          "title": "Andy Clarke answers six questions about Standout Designs for the Web",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/10/standout-design-thumbmnail.png"
         }
       ]
     },
@@ -229,7 +229,7 @@
           "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
           "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
           "publishedOn": "2026-11-30T10:00:00.000Z",
-          "wordCount": 4708,
+          "wordCount": 4706,
           "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
           "enclosure": {
             "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
