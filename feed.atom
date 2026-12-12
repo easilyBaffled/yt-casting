@@ -1,10 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-11T14:39:27.374Z</id>
+    <id>urn:2026-12-12T14:28:58.237Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-11T14:39:27.374Z</updated>
+    <updated>2026-12-12T14:28:58.237Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Weight Space Programming Explained]]></title>
+        <id>6b1c2d8c4c030a962e79ea46</id>
+        <link href="https://www.freecodecamp.org/news/weight-space-programming-explained/"/>
+        <updated>2026-12-11T17:06:20.000Z</updated>
+        <summary type="html"><![CDATA[On November 2, 2026, 4 researchers at MIT CSAIL published a blog post with a bold title: "Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights". This title is hard]]></summary>
+        <author>
+            <name>ishaan gupta</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Styling <audio> and <video> with CSS]]></title>
+        <id>https://css-tricks.com/?p=398648</id>
+        <link href="https://css-tricks.com/styling-audio-video-css/"/>
+        <updated>2026-12-11T14:41:32.000Z</updated>
+        <summary type="html"><![CDATA[We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.
+Styling <audio> and <video> with CSS originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Declan Chidlow</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences]]></title>
+        <id>https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/</id>
+        <link href="https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/"/>
+        <updated>2026-12-11T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Soumyo Chaki)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[::highlight()]]></title>
         <id>https://css-tricks.com/?page_id=394722</id>
@@ -160,16 +191,6 @@ Let’s Create random() CSS Shapes originally handwritten and published with lov
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Build an LLM Traffic-Aware AI Inference Platform on Kubernetes with Prefix-Cache Aware Routing and Openrouter Fallback]]></title>
-        <id>6b12e984073299abb7ab6515</id>
-        <link href="https://www.freecodecamp.org/news/how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback/"/>
-        <updated>2026-12-04T16:25:40.000Z</updated>
-        <summary type="html"><![CDATA[In this article, you'll learn how to make a multi-model inference serving platform on Kubernetes. You'll serve two models, one with one replica and another with two, on a total of 3 GPUs. You'll use t]]></summary>
-        <author>
-            <name>Shubham Katara</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Strings in text-overflow: A Win for Truncated Text!]]></title>
         <id>https://css-tricks.com/?p=398723</id>
         <link href="https://css-tricks.com/css-text-overflow-strings/"/>
@@ -308,19 +329,6 @@ Using Fallbacks for a Robust Front-End originally handwritten and published with
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Dev Material Archive]]></title>
-        <id>https://css-tricks.com/?p=398239</id>
-        <link href="https://css-tricks.com/dev-material-archive/"/>
-        <updated>2026-11-23T14:18:50.000Z</updated>
-        <summary type="html"><![CDATA[A new resource resurrecting lost web-dev articles and posts:
-This is an archive of written articles about web development, web design, and web accessibility that once existed on the World Wide Web and which would otherwise be lost to 
-…
-Dev Material Archive originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Meet AI 2027 Conference (Dec 1)]]></title>
         <id>https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/</id>
         <link href="https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/"/>
@@ -338,16 +346,6 @@ Dev Material Archive originally handwritten and published with love on CSS-Trick
         <summary type="html"><![CDATA[AI has sped up how teams design and build, but quality assurance (QA) testing hasn’t kept pace, and the web may be getting less accessible. Drawing on new research, Andrew Chung explains what separates the teams whose accessibility efforts are keeping up, and how to embed human judgment into AI-enabled workflows without slowing delivery.]]></summary>
         <author>
             <name>hello@smashingmagazine.com (Andrew Chung)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Should You Actually Add AI To That? A Four-Question Audit For Product Teams]]></title>
-        <id>https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/</id>
-        <link href="https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/"/>
-        <updated>2026-11-12T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[An AI feature can save users time on a task, only for them to spend it checking the results. This practical audit helps product teams decide where AI earns its place and what users need to verify its output.]]></summary>
-        <author>
-            <name>hello@smashingmagazine.com (Victor Yocco)</name>
         </author>
     </entry>
 </feed>
