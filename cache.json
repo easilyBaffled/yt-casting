@@ -244,7 +244,7 @@
           "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
           "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
           "publishedOn": "2026-11-30T10:00:00.000Z",
-          "wordCount": 4712,
+          "wordCount": 4707,
           "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
           "enclosure": {
             "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
@@ -306,7 +306,7 @@
           "description": "An AI agent is a model that can request actions, plus your code, which runs those actions in a loop until the task is done. In this course, that loop is written by hand with the OpenAI API and no fram",
           "link": "https://www.freecodecamp.org/news/build-ai-agents-from-scratch-with-javascript/",
           "publishedOn": "2026-12-09T17:42:07.000Z",
-          "wordCount": 1600,
+          "wordCount": 1606,
           "title": "Build AI Agents from Scratch with JavaScript",
           "imageUrl": "https://i.ytimg.com/vi/mIIqpQvEkH8/maxresdefault.jpg"
         },
@@ -316,7 +316,7 @@
           "description": "If your agent has ever forgotten one of your earlier requirements, then you'll know how much of a pain it is to have to repeat yourself. You could just paste the instruction back into the chat to remi",
           "link": "https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents/",
           "publishedOn": "2026-12-08T19:09:42.000Z",
-          "wordCount": 4576,
+          "wordCount": 4577,
           "title": "How to Manage Context for Long-Running AI Agents",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/0ff26382-5886-4157-8fa1-fd963132532e.png"
         },
@@ -336,7 +336,7 @@
           "description": "As a web developer, you've likely been asked if you can make certain elements animate as users scroll your website. In the past, you would normally use a JavaScript library to do this. But now you can",
           "link": "https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/",
           "publishedOn": "2026-12-08T19:04:15.000Z",
-          "wordCount": 5817,
+          "wordCount": 5791,
           "title": "How to Debug Scroll-Driven Animations with Chrome DevTools AI assistance",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/4d23b9eb-fc69-420f-8fce-e6fe7f7c7799.png"
         },
@@ -366,7 +366,7 @@
           "description": "When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di",
           "link": "https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/",
           "publishedOn": "2026-12-07T22:53:45.000Z",
-          "wordCount": 8062,
+          "wordCount": 8054,
           "title": "How to Build a Container Runtime in Go",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/e31e4b50-e559-432a-bd28-bfe03199c745.png"
         },
@@ -386,7 +386,7 @@
           "description": "If you own a domain that sends email, whether it's for a company, an app that sends password resets and receipts, or a personal website, DMARC is one way to keep email that pretends to come from your",
           "link": "https://www.freecodecamp.org/news/dmarc-rfc-9989-changes/",
           "publishedOn": "2026-12-07T14:51:47.000Z",
-          "wordCount": 6986,
+          "wordCount": 6972,
           "title": "What Changed in DMARC in 2026? How to Update Your Records for RFC 9989",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/35108b2f-fd6f-4ec5-bdd6-e4b8478af772.png"
         }
