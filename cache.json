@@ -7,6 +7,173 @@
       "articles": []
     },
     {
+      "title": "CSS-Tricks",
+      "feedUrl": "https://css-tricks.com/feed/",
+      "siteUrl": "https://css-tricks.com",
+      "articles": [
+        {
+          "id": "https://css-tricks.com/?page_id=399644",
+          "author": "Daniel Schwarz",
+          "description": "The frame-sizing CSS property makes the horizontal or vertical size of an <iframe< that of its embedded document.\nframe-sizing originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+          "publishedOn": "2026-12-15T14:50:05.000Z",
+          "wordCount": 2968,
+          "title": "frame-sizing",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
+        },
+        {
+          "id": "https://css-tricks.com/?p=398198",
+          "author": "Geoff Graham",
+          "description": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet.\nClarifying random() Cache originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/css-random-cache/",
+          "publishedOn": "2026-12-14T14:48:55.000Z",
+          "wordCount": 4078,
+          "title": "Clarifying random() Cache",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/dice-cube.webp"
+        },
+        {
+          "id": "https://css-tricks.com/?p=398648",
+          "author": "Declan Chidlow",
+          "description": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS.\nStyling <audio> and <video> with CSS originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/styling-audio-video-css/",
+          "publishedOn": "2026-12-11T14:41:32.000Z",
+          "wordCount": 3290,
+          "title": "Styling <audio> and <video> with CSS",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/styling_audio_and_video_with_CSS.png"
+        },
+        {
+          "id": "https://css-tricks.com/?page_id=394722",
+          "author": "Sunkanmi Fafowora",
+          "description": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page.\n::highlight() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
+          "publishedOn": "2026-12-10T15:11:28.000Z",
+          "wordCount": 3469,
+          "title": "::highlight()",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
+        },
+        {
+          "id": "https://css-tricks.com/?p=396696",
+          "author": "Preethi",
+          "description": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past.\n7 CSS Features I Use For Writing Concise Code originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/7-css-features-for-concise-code/",
+          "publishedOn": "2026-12-09T15:05:36.000Z",
+          "wordCount": 3196,
+          "title": "7 CSS Features I Use For Writing Concise Code",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2024/07/css-squeeze.png"
+        },
+        {
+          "id": "https://css-tricks.com/?post_type=newsletters&p=398903",
+          "author": "Geoff Graham",
+          "description": "Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t necessarily suppress the desire to learn how to code, a stance that’s slightly more hopeful than others. And Kevin’s right, there have been many different pathways to learning how to code over the years, and this is just another one. Mine was Myspace. Anyway, regardless of what your front-end learning path looks like, this issue of What’s !important is pretty stacked and definitely for you!\nWhat’s !important Newsletter #23 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/newsletter/whats-important-23/",
+          "publishedOn": "2026-12-08T14:45:43.000Z",
+          "wordCount": 2937,
+          "title": "What’s !important Newsletter #23",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/native-1200x600@2x-css-tricks-2-1024x512.png"
+        },
+        {
+          "id": "https://css-tricks.com/?p=398876",
+          "author": "Temani Afif",
+          "description": "In case you missed it, we got a new random()! Follow along to master this new CSS feature while creating cool shapes!\nLet’s Create random() CSS Shapes originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/random-css-shapes/",
+          "publishedOn": "2026-12-07T15:08:32.000Z",
+          "wordCount": 3978,
+          "title": "Let’s Create random() CSS Shapes",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/blue-gradient-wavy-edge.png"
+        },
+        {
+          "id": "https://css-tricks.com/?p=398723",
+          "author": "Daniel Schwarz",
+          "description": "What does text-overflow: <string> do, exactly? Well, text-overflow: ellipsis adds an ellipsis (…) to the end of the line box, replacing however many characters it takes up. \nStrings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/css-text-overflow-strings/",
+          "publishedOn": "2026-12-04T14:58:11.000Z",
+          "wordCount": 2679,
+          "title": "Strings in text-overflow: A Win for Truncated Text!",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/04/ellipses-brackets.jpg"
+        },
+        {
+          "id": "https://css-tricks.com/?page_id=394943",
+          "author": "Gabriel Shoyombo",
+          "description": "The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes.\ntranslate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/almanac/functions/t/translate3d/",
+          "publishedOn": "2026-12-03T16:26:16.000Z",
+          "wordCount": 3506,
+          "title": "translate3d()",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
+        },
+        {
+          "id": "https://css-tricks.com/?p=396152",
+          "author": "Geoff Graham",
+          "description": "I’m replacing the heading font in a project with a new variable file. Easy enough to register the new font with @font-face right?\n@font-face {\n  font-family: \"NewFont\";\n  src: url(\"./fonts/NewFont-Variable.woff2\") format(\"woff2\") tech(variations);\n  font-display: swap;\n  font-weight: 200 700;\n}\nIt’s declared on …\nExpanded Font Fallbacks originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/expanded-font-fallbacks/",
+          "publishedOn": "2026-12-02T15:03:43.000Z",
+          "wordCount": 2265,
+          "title": "Expanded Font Fallbacks",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/02/system-fonts.jpg"
+        },
+        {
+          "id": "https://css-tricks.com/?page_id=398844",
+          "author": "Geoff Graham",
+          "description": "The CSS alpha() function takes a relative color and adds transparency to it.\nalpha() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/almanac/functions/a/alpha/",
+          "publishedOn": "2026-12-01T17:39:54.000Z",
+          "wordCount": 2970,
+          "title": "alpha()",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
+        },
+        {
+          "id": "https://css-tricks.com/?p=395601",
+          "author": "Preethi",
+          "description": "When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because they’re all in scope. One scroll, many elements.\nCSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
+          "publishedOn": "2026-11-30T14:51:09.000Z",
+          "wordCount": 3147,
+          "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/12/carousel-slides.png"
+        },
+        {
+          "id": "https://css-tricks.com/?p=398761",
+          "author": "Geoff Graham",
+          "description": "I honestly hadn't thought about \"getting caught\" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well.\nUsing light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
+          "publishedOn": "2026-11-27T16:01:31.000Z",
+          "wordCount": 2604,
+          "title": "Using light-dark() without getting caught out",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/12/candles-lightbulb-1024x512.png"
+        },
+        {
+          "id": "https://css-tricks.com/?p=398743",
+          "author": "Geoff Graham",
+          "description": "Hey folks! I’m just so dang excited about this little project I’m working on with long-time author Lee Meyer that I had to share it with you before it goes out.\nWe’re going full 2013-meets-2026 with an art-directed piece that …\nRSS Club: Preview Art-Directed Scrollytelling Article originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/",
+          "publishedOn": "2026-11-25T15:32:42.000Z",
+          "wordCount": 1734,
+          "title": "RSS Club: Preview Art-Directed Scrollytelling Article",
+          "enclosure": {
+            "url": "https://css-tricks.com/wp-content/uploads/2026/11/remix-scroll.mp4",
+            "length": "15516421",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
+        },
+        {
+          "id": "https://css-tricks.com/?p=398126",
+          "author": "Kevin Powell",
+          "description": "Where style queries shine is when the condition and the styles need to live in different places, or when one condition needs to affect several things at once: components that keep working, and adapt sensibly, no matter where they end up.\nStyle Queries as Conditional Modifiers originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/css-style-queries-as-conditional-modifiers/",
+          "publishedOn": "2026-11-25T14:06:34.000Z",
+          "wordCount": 3497,
+          "title": "Style Queries as Conditional Modifiers",
+          "enclosure": {
+            "url": "https://css-tricks.com/wp-content/uploads/2026/11/20261116-1529-04.2595129.mp4",
+            "length": "5847089",
+            "type": "video/mp4"
+          },
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/10/container-style-queries.png"
+        }
+      ]
+    },
+    {
       "title": "Articles on Smashing Magazine — For Web Designers And Developers",
       "feedUrl": "https://www.smashingmagazine.com/feed/",
       "siteUrl": "https://www.smashingmagazine.com/",
@@ -32,7 +199,7 @@
           "description": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
           "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
           "publishedOn": "2026-12-11T08:00:00.000Z",
-          "wordCount": 8504,
+          "wordCount": 8507,
           "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
           "enclosure": {
             "url": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
@@ -92,7 +259,7 @@
           "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
           "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
           "publishedOn": "2026-11-30T10:00:00.000Z",
-          "wordCount": 4710,
+          "wordCount": 4707,
           "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
           "enclosure": {
             "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
@@ -139,6 +306,16 @@
       "siteUrl": "https://www.freecodecamp.org/news/",
       "articles": [
         {
+          "id": "6b21921bbf48f6d0600fc926",
+          "author": "Rohit Lakhotia",
+          "description": "Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps calling it in a loop. Within a few minutes, it's sending",
+          "link": "https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/",
+          "publishedOn": "2026-12-15T19:16:43.000Z",
+          "wordCount": 5769,
+          "title": "How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/6205892b-6126-46ca-8dee-55b59f6f89da.png"
+        },
+        {
           "id": "6b208df72dc25ad043ca9864",
           "author": "Samuel Emediong Thomas",
           "description": "Most teams don't push every dataset into one expensive database. They drop raw files into cheap storage, describe those files in a catalog, and let analysts query them with SQL whenever they need to.",
@@ -154,7 +331,7 @@
           "description": "AI agents can perform many different tasks. They can read documents, call APIs, query databases, invoke tools, and perform actions for users. But giving an AI agent access to sensitive data introduces",
           "link": "https://www.freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization/",
           "publishedOn": "2026-12-14T18:33:02.000Z",
-          "wordCount": 6144,
+          "wordCount": 6154,
           "title": "How to Build an AI Agent with Encryption and Cryptographic Authorization",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/37044697-dfda-4cf5-9e71-50030ce7ec5c.png"
         },
@@ -174,7 +351,7 @@
           "description": "An AI agent is a model that can request actions, plus your code, which runs those actions in a loop until the task is done. In this course, that loop is written by hand with the OpenAI API and no fram",
           "link": "https://www.freecodecamp.org/news/build-ai-agents-from-scratch-with-javascript/",
           "publishedOn": "2026-12-09T17:42:07.000Z",
-          "wordCount": 1606,
+          "wordCount": 1600,
           "title": "Build AI Agents from Scratch with JavaScript",
           "imageUrl": "https://i.ytimg.com/vi/mIIqpQvEkH8/maxresdefault.jpg"
         },
@@ -204,7 +381,7 @@
           "description": "As a web developer, you've likely been asked if you can make certain elements animate as users scroll your website. In the past, you would normally use a JavaScript library to do this. But now you can",
           "link": "https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/",
           "publishedOn": "2026-12-08T19:04:15.000Z",
-          "wordCount": 5791,
+          "wordCount": 5817,
           "title": "How to Debug Scroll-Driven Animations with Chrome DevTools AI assistance",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/4d23b9eb-fc69-420f-8fce-e6fe7f7c7799.png"
         },
@@ -214,7 +391,7 @@
           "description": "If you find it hard to imagine that you can build and deploy a full-stack app in 10 minutes with a working back-end, then this tutorial is for you. Here, we'll work through a practical example and bui",
           "link": "https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system/",
           "publishedOn": "2026-12-08T19:01:44.000Z",
-          "wordCount": 7267,
+          "wordCount": 7263,
           "title": "How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/3d0a7eac-8080-468f-ba8f-987e00bf7a00.png"
         },
@@ -227,16 +404,6 @@
           "wordCount": 5646,
           "title": "How to Build a Job Search Engine with PostgreSQL and pgvector",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/8feae372-3192-4bf9-89f6-b80d8d5c7b4b.png"
-        },
-        {
-          "id": "6b1738fad14f0ce59994ecc5",
-          "author": "Karan Pratap Singh",
-          "description": "When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di",
-          "link": "https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/",
-          "publishedOn": "2026-12-07T22:53:45.000Z",
-          "wordCount": 8054,
-          "title": "How to Build a Container Runtime in Go",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/e31e4b50-e559-432a-bd28-bfe03199c745.png"
         }
       ]
     }
