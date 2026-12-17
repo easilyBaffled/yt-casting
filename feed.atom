@@ -1,10 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-16T11:34:11.094Z</id>
+    <id>urn:2026-12-17T05:29:15.771Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-16T11:34:11.094Z</updated>
+    <updated>2026-12-17T05:29:15.771Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Introducing Contributor Cohorts]]></title>
+        <id>6b23095a5001b2ba89367ac6</id>
+        <link href="https://www.freecodecamp.org/news/introducing-contributor-cohorts/"/>
+        <updated>2026-12-16T21:57:46.000Z</updated>
+        <summary type="html"><![CDATA[Contributor Cohorts are freeCodeCamp's new program for people who want to start contributing to our codebase, and eventually grow into long-term collaborators. Over 12 weeks, you'll get comfortable wi]]></summary>
+        <author>
+            <name>Naomi Carrigan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[What Happens When RSA Encryption Actually Breaks]]></title>
+        <id>6b22b92c6568701749794ad4</id>
+        <link href="https://www.freecodecamp.org/news/what-happens-when-rsa-encryption-actually-breaks/"/>
+        <updated>2026-12-16T16:15:40.000Z</updated>
+        <summary type="html"><![CDATA[RSA-2048 protects a large part of the internet, and its security depends on integer factorization: multiplying two large prime numbers is easy, but factoring their 617-digit product back into those pr]]></summary>
+        <author>
+            <name>Beau Carnes</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Remixable Scrollytelling With Animation Timelines]]></title>
+        <id>https://css-tricks.com/?p=398716</id>
+        <link href="https://css-tricks.com/scrollytelling-css-animation-timelines/"/>
+        <updated>2026-12-16T15:12:41.000Z</updated>
+        <summary type="html"><![CDATA[A choose-your-own story that's as personal — or technical — as you want.
+Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Lee Meyer</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained]]></title>
         <id>6b21921bbf48f6d0600fc926</id>
@@ -171,26 +202,6 @@ Styling <audio> and <video> with CSS originally handwritten and published with l
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity]]></title>
-        <id>6b185418846a264a743b33c2</id>
-        <link href="https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system/"/>
-        <updated>2026-12-08T19:01:44.000Z</updated>
-        <summary type="html"><![CDATA[If you find it hard to imagine that you can build and deploy a full-stack app in 10 minutes with a working back-end, then this tutorial is for you. Here, we'll work through a practical example and bui]]></summary>
-        <author>
-            <name>Anna Muzykina</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Build a Job Search Engine with PostgreSQL and pgvector]]></title>
-        <id>6b1842222961247607cd089b</id>
-        <link href="https://www.freecodecamp.org/news/build-job-search-engine-postgresql-pgvector/"/>
-        <updated>2026-12-08T17:45:06.000Z</updated>
-        <summary type="html"><![CDATA[Job boards allow you to search through their listings for a role that you like and want to apply for. They often do this with a plain old keyword search or the relatively new vector (semantic) search.]]></summary>
-        <author>
-            <name>Chidera Humphrey</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[What’s !important Newsletter #23]]></title>
         <id>https://css-tricks.com/?post_type=newsletters&amp;p=398903</id>
         <link href="https://css-tricks.com/newsletter/whats-important-23/"/>
@@ -325,37 +336,6 @@ We’re going full 2013-meets-2026 with an art-directed piece that …
 RSS Club: Preview Art-Directed Scrollytelling Article originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Style Queries as Conditional Modifiers]]></title>
-        <id>https://css-tricks.com/?p=398126</id>
-        <link href="https://css-tricks.com/css-style-queries-as-conditional-modifiers/"/>
-        <updated>2026-11-25T14:06:34.000Z</updated>
-        <summary type="html"><![CDATA[Where style queries shine is when the condition and the styles need to live in different places, or when one condition needs to affect several things at once: components that keep working, and adapt sensibly, no matter where they end up.
-Style Queries as Conditional Modifiers originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Kevin Powell</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Meet AI 2027 Conference (Dec 1)]]></title>
-        <id>https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/</id>
-        <link href="https://smashingmagazine.com/2026/11/online-smashingconf-ai-2027/"/>
-        <updated>2026-11-17T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Roll up your sleeves! Meet shiny new [AI 2027 Conference](https://smashingconf.com/ai-2027-conference), a friendly online conference on AI-ready design systems, AI + Figma and AI design patterns. What to expect in 2027 and where teams are getting AI right. [Jump to tickets.](https://smashingconf.com/ai-2027-conference/registration)]]></summary>
-        <author>
-            <name>hello@smashingmagazine.com (Iris Lješnjanin)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Sped Up The Build: How Can Accessibility Testing Keep Up?]]></title>
-        <id>https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/</id>
-        <link href="https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/"/>
-        <updated>2026-11-17T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[AI has sped up how teams design and build, but quality assurance (QA) testing hasn’t kept pace, and the web may be getting less accessible. Drawing on new research, Andrew Chung explains what separates the teams whose accessibility efforts are keeping up, and how to embed human judgment into AI-enabled workflows without slowing delivery.]]></summary>
-        <author>
-            <name>hello@smashingmagazine.com (Andrew Chung)</name>
         </author>
     </entry>
 </feed>
