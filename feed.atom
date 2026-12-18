@@ -1,10 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-17T05:29:15.771Z</id>
+    <id>urn:2026-12-18T04:54:16.168Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-17T05:29:15.771Z</updated>
+    <updated>2026-12-18T04:54:16.168Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[How to Handle Errors and Retries in n8n Workflows]]></title>
+        <id>6b248ccd6d7e2be42de2b9ab</id>
+        <link href="https://www.freecodecamp.org/news/n8n-error-handling-and-retries/"/>
+        <updated>2026-12-18T01:30:53.000Z</updated>
+        <summary type="html"><![CDATA[A workflow that runs successfully during testing can behave quite differently when you schedule it to run every day. An external API might stop responding, an authentication token might expire, or a s]]></summary>
+        <author>
+            <name>Vikrant Bhalodia</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Accessibility Debt Of Vibe Coding]]></title>
+        <id>https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/</id>
+        <link href="https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/"/>
+        <updated>2026-12-17T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Eleanor Hecks)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Introducing Contributor Cohorts]]></title>
         <id>6b23095a5001b2ba89367ac6</id>
@@ -189,16 +209,6 @@ Styling <audio> and <video> with CSS originally handwritten and published with l
         <summary type="html"><![CDATA[Every Flutter app I have written starts the same way. The first import in almost every file is import 'package:flutter/material.dart';, and I've never thought twice about it. Then the Flutter team ann]]></summary>
         <author>
             <name>Gidudu Nicholas</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Debug Scroll-Driven Animations with Chrome DevTools AI assistance]]></title>
-        <id>6b1854af2d49eaf3aac6cbbf</id>
-        <link href="https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/"/>
-        <updated>2026-12-08T19:04:15.000Z</updated>
-        <summary type="html"><![CDATA[As a web developer, you've likely been asked if you can make certain elements animate as users scroll your website. In the past, you would normally use a JavaScript library to do this. But now you can]]></summary>
-        <author>
-            <name>Ophy Boamah</name>
         </author>
     </entry>
     <entry>
