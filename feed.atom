@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-21T05:01:01.442Z</id>
+    <id>urn:2026-12-22T06:20:21.772Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-21T05:01:01.442Z</updated>
+    <updated>2026-12-22T06:20:21.772Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[How to Build a Typosquatting Checker for Your Domain in Python]]></title>
+        <id>6b29de3858e6c952daccef9c</id>
+        <link href="https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/"/>
+        <updated>2026-12-22T02:19:35.000Z</updated>
+        <summary type="html"><![CDATA[In May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like fifa.click. Others added a word, like jobs-fifa.com. If]]></summary>
+        <author>
+            <name>Furqan Ashraf</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How to Add Picture-in-Picture to a Flutter Video Call on Android and iOS]]></title>
         <id>6b2891c51d2570aa85636085</id>
@@ -146,16 +156,6 @@ frame-sizing originally handwritten and published with love on CSS-Tricks. You s
 Clarifying random() Cache originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Weight Space Programming Explained]]></title>
-        <id>6b1c2d8c4c030a962e79ea46</id>
-        <link href="https://www.freecodecamp.org/news/weight-space-programming-explained/"/>
-        <updated>2026-12-11T17:06:20.000Z</updated>
-        <summary type="html"><![CDATA[On November 2, 2026, 4 researchers at MIT CSAIL published a blog post with a bold title: "Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights". This title is hard]]></summary>
-        <author>
-            <name>ishaan gupta</name>
         </author>
     </entry>
     <entry>
