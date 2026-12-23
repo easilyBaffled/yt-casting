@@ -1,10 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-22T06:20:21.772Z</id>
+    <id>urn:2026-12-23T05:40:28.124Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-22T06:20:21.772Z</updated>
+    <updated>2026-12-23T05:40:28.124Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[What’s !important Newsletter #24]]></title>
+        <id>https://css-tricks.com/?post_type=newsletters&amp;p=399925</id>
+        <link href="https://css-tricks.com/newsletter/whats-important-24/"/>
+        <updated>2026-12-22T15:29:10.000Z</updated>
+        <summary type="html"><![CDATA[This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026!
+What’s !important Newsletter #24 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
+        <author>
+            <name>Geoff Graham</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Designing AI Recommendations Users Can Own]]></title>
+        <id>https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/</id>
+        <link href="https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/"/>
+        <updated>2026-12-22T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Victor Yocco)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How to Build a Typosquatting Checker for Your Domain in Python]]></title>
         <id>6b29de3858e6c952daccef9c</id>
@@ -332,18 +353,6 @@ CSS timeline-scope: One Scroll, Multiple Carousels originally handwritten and pu
         <updated>2026-11-27T16:01:31.000Z</updated>
         <summary type="html"><![CDATA[I honestly hadn't thought about "getting caught" by light-dark() — particularly when leaning heavily on it for this site — but Martin Underhill explains the user and rendering considerations, making me reflect on my choices as well.
 Using light-dark() without getting caught out originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Geoff Graham</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[RSS Club: Preview Art-Directed Scrollytelling Article]]></title>
-        <id>https://css-tricks.com/?p=398743</id>
-        <link href="https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/"/>
-        <updated>2026-11-25T15:32:42.000Z</updated>
-        <summary type="html"><![CDATA[Hey folks! I’m just so dang excited about this little project I’m working on with long-time author Lee Meyer that I had to share it with you before it goes out.
-We’re going full 2013-meets-2026 with an art-directed piece that …
-RSS Club: Preview Art-Directed Scrollytelling Article originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Geoff Graham</name>
         </author>

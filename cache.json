@@ -12,6 +12,16 @@
       "siteUrl": "https://css-tricks.com",
       "articles": [
         {
+          "id": "https://css-tricks.com/?post_type=newsletters&p=399925",
+          "author": "Geoff Graham",
+          "description": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026!\nWhat’s !important Newsletter #24 originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
+          "link": "https://css-tricks.com/newsletter/whats-important-24/",
+          "publishedOn": "2026-12-22T15:29:10.000Z",
+          "wordCount": 2832,
+          "title": "What’s !important Newsletter #24",
+          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/1.png"
+        },
+        {
           "id": "https://css-tricks.com/?p=398716",
           "author": "Lee Meyer",
           "description": "A choose-your-own story that's as personal — or technical — as you want.\nRemixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
@@ -150,21 +160,6 @@
           "wordCount": 2849,
           "title": "Using light-dark() without getting caught out",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/12/candles-lightbulb-1024x512.png"
-        },
-        {
-          "id": "https://css-tricks.com/?p=398743",
-          "author": "Geoff Graham",
-          "description": "Hey folks! I’m just so dang excited about this little project I’m working on with long-time author Lee Meyer that I had to share it with you before it goes out.\nWe’re going full 2013-meets-2026 with an art-directed piece that …\nRSS Club: Preview Art-Directed Scrollytelling Article originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/",
-          "publishedOn": "2026-11-25T15:32:42.000Z",
-          "wordCount": 1979,
-          "title": "RSS Club: Preview Art-Directed Scrollytelling Article",
-          "enclosure": {
-            "url": "https://css-tricks.com/wp-content/uploads/2026/11/remix-scroll.mp4",
-            "length": "15516421",
-            "type": "video/mp4"
-          },
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
         }
       ]
     },
@@ -174,12 +169,27 @@
       "siteUrl": "https://www.smashingmagazine.com/",
       "articles": [
         {
+          "id": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+          "author": "hello@smashingmagazine.com (Victor Yocco)",
+          "description": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales.",
+          "link": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+          "publishedOn": "2026-12-22T13:00:00.000Z",
+          "wordCount": 8339,
+          "title": "Designing AI Recommendations Users Can Own",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg",
+            "length": "0",
+            "type": "image/jpg"
+          },
+          "imageUrl": "http://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg"
+        },
+        {
           "id": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
           "author": "hello@smashingmagazine.com (Eleanor Hecks)",
           "description": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
           "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
           "publishedOn": "2026-12-17T08:00:00.000Z",
-          "wordCount": 4580,
+          "wordCount": 4599,
           "title": "The Accessibility Debt Of Vibe Coding",
           "enclosure": {
             "url": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
@@ -209,7 +219,7 @@
           "description": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
           "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
           "publishedOn": "2026-12-11T08:00:00.000Z",
-          "wordCount": 8504,
+          "wordCount": 8500,
           "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
           "enclosure": {
             "url": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
@@ -269,7 +279,7 @@
           "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
           "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
           "publishedOn": "2026-11-30T10:00:00.000Z",
-          "wordCount": 4705,
+          "wordCount": 4712,
           "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
           "enclosure": {
             "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
@@ -291,7 +301,7 @@
           "description": "In May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like fifa.click. Others added a word, like jobs-fifa.com. If",
           "link": "https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/",
           "publishedOn": "2026-12-22T02:19:35.000Z",
-          "wordCount": 9654,
+          "wordCount": 11485,
           "title": "How to Build a Typosquatting Checker for Your Domain in Python",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e135008490269cb3022acbf/a414b3cd-0158-44c4-b660-9c7709db801d.png"
         },
@@ -331,7 +341,7 @@
           "description": "A workflow that runs successfully during testing can behave quite differently when you schedule it to run every day. An external API might stop responding, an authentication token might expire, or a s",
           "link": "https://www.freecodecamp.org/news/n8n-error-handling-and-retries/",
           "publishedOn": "2026-12-18T01:30:53.000Z",
-          "wordCount": 12707,
+          "wordCount": 12674,
           "title": "How to Handle Errors and Retries in n8n Workflows",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e135008490269cb3022acbf/5ca3b15a-d21e-4a81-ac82-d899ba9c4ba1.png"
         },
