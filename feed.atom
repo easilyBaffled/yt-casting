@@ -1,10 +1,50 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-24T05:43:35.315Z</id>
+    <id>urn:2026-12-25T05:32:36.056Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-24T05:43:35.315Z</updated>
+    <updated>2026-12-25T05:32:36.056Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard]]></title>
+        <id>6b2c6067e58fc2765899ca67</id>
+        <link href="https://www.freecodecamp.org/news/how-to-build-a-cheap-personal-vpn-on-aws-lightsail-or-ec2-with-wireguard/"/>
+        <updated>2026-12-23T23:59:35.000Z</updated>
+        <summary type="html"><![CDATA[Public Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports, and cafés share the same problem: you don't know who's on the network or who runs it. A virtual private network (VPN) h]]></summary>
+        <author>
+            <name>Samuel Emediong Thomas</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Christmas presents from the freeCodeCamp community to help you crush it in 2027]]></title>
+        <id>6b2c1e10ef42b1c6f752348b</id>
+        <link href="https://www.freecodecamp.org/news/christmas-presents-from-the-freecodecamp-community-to-help-you-crush-it-in-2027/"/>
+        <updated>2026-12-23T19:16:32.000Z</updated>
+        <summary type="html"><![CDATA[The freeCodeCamp community has built SO MUCH this year. I'm proud to announce the following MAJOR improvements to freeCodeCamp. Improvement #1: We just launched the world's first ever FREE Spanish, En]]></summary>
+        <author>
+            <name>Quincy Larson</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx]]></title>
+        <id>6b2bf0fe0552885c902b726d</id>
+        <link href="https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app/"/>
+        <updated>2026-12-23T16:04:14.000Z</updated>
+        <summary type="html"><![CDATA[A microservices architecture, often just simply called microservices, is a popular approach to building applications. It breaks down a large system into small, independent services, each designed to d]]></summary>
+        <author>
+            <name>Taiwo Adefowope Shobo</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[How to Become a Design Engineer: A Beginner's Guide]]></title>
+        <id>6b2befd7bcf9424891421598</id>
+        <link href="https://www.freecodecamp.org/news/how-to-become-a-design-engineer-beginners-guide/"/>
+        <updated>2026-12-23T15:59:19.000Z</updated>
+        <summary type="html"><![CDATA[I've been a design engineer for a long time. It's what I was doing before the term was even coined. I didn't know this job existed back in 2016 when I got started, I've always just enjoyed creating be]]></summary>
+        <author>
+            <name>Manu Arora</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How TypeScript 7.1 Makes Coding Agents Smarter]]></title>
         <id>6b2ae0594a25356ad14e592c</id>
@@ -97,26 +137,6 @@ What’s !important Newsletter #24 originally handwritten and published with lov
         </author>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Introducing Contributor Cohorts]]></title>
-        <id>6b23095a5001b2ba89367ac6</id>
-        <link href="https://www.freecodecamp.org/news/introducing-contributor-cohorts/"/>
-        <updated>2026-12-16T21:57:46.000Z</updated>
-        <summary type="html"><![CDATA[Contributor Cohorts are freeCodeCamp's new program for people who want to start contributing to our codebase, and eventually grow into long-term collaborators. Over 12 weeks, you'll get comfortable wi]]></summary>
-        <author>
-            <name>Naomi Carrigan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[What Happens When RSA Encryption Actually Breaks]]></title>
-        <id>6b22b92c6568701749794ad4</id>
-        <link href="https://www.freecodecamp.org/news/what-happens-when-rsa-encryption-actually-breaks/"/>
-        <updated>2026-12-16T16:15:40.000Z</updated>
-        <summary type="html"><![CDATA[RSA-2048 protects a large part of the internet, and its security depends on integer factorization: multiplying two large prime numbers is easy, but factoring their 617-digit product back into those pr]]></summary>
-        <author>
-            <name>Beau Carnes</name>
-        </author>
-    </entry>
-    <entry>
         <title type="html"><![CDATA[Remixable Scrollytelling With Animation Timelines]]></title>
         <id>https://css-tricks.com/?p=398716</id>
         <link href="https://css-tricks.com/scrollytelling-css-animation-timelines/"/>
@@ -125,16 +145,6 @@ What’s !important Newsletter #24 originally handwritten and published with lov
 Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Lee Meyer</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained]]></title>
-        <id>6b21921bbf48f6d0600fc926</id>
-        <link href="https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/"/>
-        <updated>2026-12-15T19:16:43.000Z</updated>
-        <summary type="html"><![CDATA[Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps calling it in a loop. Within a few minutes, it's sending]]></summary>
-        <author>
-            <name>Rohit Lakhotia</name>
         </author>
     </entry>
     <entry>
@@ -156,16 +166,6 @@ frame-sizing originally handwritten and published with love on CSS-Tricks. You s
         <summary type="html"><![CDATA[A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs on real Android and iOS devices before they affect users.]]></summary>
         <author>
             <name>hello@smashingmagazine.com (Vaishali Vatsayan)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Build a Data Lake on AWS Using Amazon S3, Glue, and Athena]]></title>
-        <id>6b208df72dc25ad043ca9864</id>
-        <link href="https://www.freecodecamp.org/news/build-a-data-lake-using-s3-glue-and-athena/"/>
-        <updated>2026-12-15T00:46:47.000Z</updated>
-        <summary type="html"><![CDATA[Most teams don't push every dataset into one expensive database. They drop raw files into cheap storage, describe those files in a catalog, and let analysts query them with SQL whenever they need to.]]></summary>
-        <author>
-            <name>Samuel Emediong Thomas</name>
         </author>
     </entry>
     <entry>
