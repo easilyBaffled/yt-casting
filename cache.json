@@ -174,7 +174,7 @@
           "description": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, impacts, controls, and rationales.",
           "link": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
           "publishedOn": "2026-12-22T13:00:00.000Z",
-          "wordCount": 8348,
+          "wordCount": 8341,
           "title": "Designing AI Recommendations Users Can Own",
           "enclosure": {
             "url": "http://files.smashing.media/articles/designing-ai-recommendations-users-can-own/designing-ai-recommendations-users-can-own.jpg",
@@ -189,7 +189,7 @@
           "description": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
           "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
           "publishedOn": "2026-12-17T08:00:00.000Z",
-          "wordCount": 4589,
+          "wordCount": 4586,
           "title": "The Accessibility Debt Of Vibe Coding",
           "enclosure": {
             "url": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
@@ -279,7 +279,7 @@
           "description": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
           "link": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
           "publishedOn": "2026-11-30T10:00:00.000Z",
-          "wordCount": 4710,
+          "wordCount": 4708,
           "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
           "enclosure": {
             "url": "http://archive.smashing.media/assets/344dbf88-fdf9-42bb-adb4-46f01eedd629/a6b9bd64-491c-4be4-bb3e-0295fea6f0c6/dec-19-dear-moon-merry-christmas-preview-opt.png",
@@ -295,6 +295,16 @@
       "feedUrl": "https://www.freecodecamp.org/news/rss/",
       "siteUrl": "https://www.freecodecamp.org/news/",
       "articles": [
+        {
+          "id": "6b2d6b175ae0025b01616f2d",
+          "author": "Naomi Carrigan",
+          "description": "2026 has been a super productive year for the global freeCodeCamp community. As we enter our 13th year as a community, we’re firing on all cylinders. We're getting more done than ever so we can help e",
+          "link": "https://www.freecodecamp.org/news/freecodecamp-s-top-open-source-contributors-of-2026/",
+          "publishedOn": "2026-12-24T18:57:26.000Z",
+          "wordCount": 4179,
+          "title": "freeCodeCamp's Top Open Source Contributors of 2026",
+          "imageUrl": "https://cdn.hashnode.com/uploads/covers/6354793a48f6ebd7a37ed09c/1b4d24c0-205a-4e24-953f-bcef8fa70196.png"
+        },
         {
           "id": "6b2c6067e58fc2765899ca67",
           "author": "Samuel Emediong Thomas",
@@ -371,7 +381,7 @@
           "description": "Modern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the page or asking the server over and over again for new da",
           "link": "https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/",
           "publishedOn": "2026-12-18T21:54:09.000Z",
-          "wordCount": 13028,
+          "wordCount": 12978,
           "title": "Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/a78d4e81-5e23-4793-be3f-6b31a0a28ee7.png"
         },
@@ -384,16 +394,6 @@
           "wordCount": 7831,
           "title": "Build a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/cd121cd9-ca86-4109-965e-e64123c64d4e.png"
-        },
-        {
-          "id": "6b248ccd6d7e2be42de2b9ab",
-          "author": "Vikrant Bhalodia",
-          "description": "A workflow that runs successfully during testing can behave quite differently when you schedule it to run every day. An external API might stop responding, an authentication token might expire, or a s",
-          "link": "https://www.freecodecamp.org/news/n8n-error-handling-and-retries/",
-          "publishedOn": "2026-12-18T01:30:53.000Z",
-          "wordCount": 12759,
-          "title": "How to Handle Errors and Retries in n8n Workflows",
-          "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e135008490269cb3022acbf/5ca3b15a-d21e-4a81-ac82-d899ba9c4ba1.png"
         }
       ]
     }

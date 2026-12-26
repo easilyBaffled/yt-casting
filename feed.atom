@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-25T05:32:36.056Z</id>
+    <id>urn:2026-12-26T05:29:18.149Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-25T05:32:36.056Z</updated>
+    <updated>2026-12-26T05:29:18.149Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[freeCodeCamp's Top Open Source Contributors of 2026]]></title>
+        <id>6b2d6b175ae0025b01616f2d</id>
+        <link href="https://www.freecodecamp.org/news/freecodecamp-s-top-open-source-contributors-of-2026/"/>
+        <updated>2026-12-24T18:57:26.000Z</updated>
+        <summary type="html"><![CDATA[2026 has been a super productive year for the global freeCodeCamp community. As we enter our 13th year as a community, we’re firing on all cylinders. We're getting more done than ever so we can help e]]></summary>
+        <author>
+            <name>Naomi Carrigan</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard]]></title>
         <id>6b2c6067e58fc2765899ca67</id>
@@ -114,16 +124,6 @@ What’s !important Newsletter #24 originally handwritten and published with lov
         <summary type="html"><![CDATA[In this article, you'll learn how to build a secure enterprise web application using ASP.NET Core with authentication, authorization, input validation, database security, and monitoring. I'll explain]]></summary>
         <author>
             <name>Gopinath Karunanithi</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[How to Handle Errors and Retries in n8n Workflows]]></title>
-        <id>6b248ccd6d7e2be42de2b9ab</id>
-        <link href="https://www.freecodecamp.org/news/n8n-error-handling-and-retries/"/>
-        <updated>2026-12-18T01:30:53.000Z</updated>
-        <summary type="html"><![CDATA[A workflow that runs successfully during testing can behave quite differently when you schedule it to run every day. An external API might stop responding, an authentication token might expire, or a s]]></summary>
-        <author>
-            <name>Vikrant Bhalodia</name>
         </author>
     </entry>
     <entry>
