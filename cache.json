@@ -110,16 +110,6 @@
           "wordCount": 2924,
           "title": "Strings in text-overflow: A Win for Truncated Text!",
           "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/04/ellipses-brackets.jpg"
-        },
-        {
-          "id": "https://css-tricks.com/?page_id=394943",
-          "author": "Gabriel Shoyombo",
-          "description": "The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes.\ntranslate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.",
-          "link": "https://css-tricks.com/almanac/functions/t/translate3d/",
-          "publishedOn": "2026-12-03T16:26:16.000Z",
-          "wordCount": 3751,
-          "title": "translate3d()",
-          "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
         }
       ]
     },
@@ -128,6 +118,21 @@
       "feedUrl": "https://www.smashingmagazine.com/feed/",
       "siteUrl": "https://www.smashingmagazine.com/",
       "articles": [
+        {
+          "id": "https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/",
+          "author": "hello@smashingmagazine.com (Cosima Mielke)",
+          "description": "Whether 2027 has already begun as you’re reading this or you’re still waiting for the big countdown to start, how about some new wallpapers to get your desktop ready for the new year? We’ve got you covered.",
+          "link": "https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/",
+          "publishedOn": "2026-12-31T09:00:00.000Z",
+          "wordCount": 4515,
+          "title": "New Year, New Horizons (January 2027 Wallpapers Edition)",
+          "enclosure": {
+            "url": "http://files.smashing.media/articles/desktop-wallpaper-calendars-january-2027/jan-27-ink-range-preview-opt.png",
+            "length": "0",
+            "type": "image/png"
+          },
+          "imageUrl": "http://files.smashing.media/articles/desktop-wallpaper-calendars-january-2027/jan-27-ink-range-preview-opt.png"
+        },
         {
           "id": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
           "author": "hello@smashingmagazine.com (Mythili Raju)",
@@ -164,7 +169,7 @@
           "description": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into every stage of your workflow.",
           "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
           "publishedOn": "2026-12-17T08:00:00.000Z",
-          "wordCount": 4576,
+          "wordCount": 4702,
           "title": "The Accessibility Debt Of Vibe Coding",
           "enclosure": {
             "url": "http://files.smashing.media/articles/accessibility-debt-vibe-coding/accessibility-debt-vibe-coding.jpg",
@@ -194,7 +199,7 @@
           "description": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles work best and how to combine their strengths to make interfaces more engaging and accessible.",
           "link": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
           "publishedOn": "2026-12-11T08:00:00.000Z",
-          "wordCount": 8503,
+          "wordCount": 8512,
           "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
           "enclosure": {
             "url": "http://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/moving-beyond-flat-design-interactive-experiences.jpg",
@@ -296,7 +301,7 @@
           "description": "The freeCodeCamp community has built SO MUCH this year. I'm proud to announce the following MAJOR improvements to freeCodeCamp. Improvement #1: We just launched the world's first ever FREE Spanish, En",
           "link": "https://www.freecodecamp.org/news/christmas-presents-from-the-freecodecamp-community-to-help-you-crush-it-in-2027/",
           "publishedOn": "2026-12-23T19:16:32.000Z",
-          "wordCount": 3040,
+          "wordCount": 3041,
           "title": "Christmas presents from the freeCodeCamp community to help you crush it in 2027",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5dfa3725066598ab2752cc5d/45234040-359f-4254-af3a-dc7574f4a8de.png"
         },
@@ -306,7 +311,7 @@
           "description": "A microservices architecture, often just simply called microservices, is a popular approach to building applications. It breaks down a large system into small, independent services, each designed to d",
           "link": "https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app/",
           "publishedOn": "2026-12-23T16:04:14.000Z",
-          "wordCount": 7583,
+          "wordCount": 7615,
           "title": "How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx",
           "imageUrl": "https://cdn.hashnode.com/uploads/covers/5e1e335a7a1d3fcc59028c64/bc56a92e-06bd-4fb0-befc-92ffe422aeff.png"
         },

@@ -1,10 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2027-01-01T06:17:45.364Z</id>
+    <id>urn:2027-01-02T05:43:19.338Z</id>
     <title>osmos::feed</title>
-    <updated>2027-01-01T06:17:45.364Z</updated>
+    <updated>2027-01-02T05:43:19.338Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[New Year, New Horizons (January 2027 Wallpapers Edition)]]></title>
+        <id>https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/</id>
+        <link href="https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/"/>
+        <updated>2026-12-31T09:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Whether 2027 has already begun as you’re reading this or you’re still waiting for the big countdown to start, how about some new wallpapers to get your desktop ready for the new year? We’ve got you covered.]]></summary>
+        <author>
+            <name>hello@smashingmagazine.com (Cosima Mielke)</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[How to Build a Spin the Wheel App with HTML, CSS, and JavaScript]]></title>
         <id>6b35a1da514ad75238f00967</id>
@@ -283,17 +293,6 @@ Let’s Create random() CSS Shapes originally handwritten and published with lov
 Strings in text-overflow: A Win for Truncated Text! originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
         <author>
             <name>Daniel Schwarz</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[translate3d()]]></title>
-        <id>https://css-tricks.com/?page_id=394943</id>
-        <link href="https://css-tricks.com/almanac/functions/t/translate3d/"/>
-        <updated>2026-12-03T16:26:16.000Z</updated>
-        <summary type="html"><![CDATA[The translate3d() transform function moves an element in a three-dimensional space along the x, y, and z axes.
-translate3d() originally handwritten and published with love on CSS-Tricks. You should really get the newsletter as well.]]></summary>
-        <author>
-            <name>Gabriel Shoyombo</name>
         </author>
     </entry>
 </feed>
